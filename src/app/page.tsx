@@ -33,9 +33,7 @@ export default function Home() {
       <div className="relative z-20 flex flex-grow items-center justify-center text-center text-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold tracking-tight mb-4 drop-shadow-lg">
-              AAL
-            </h1>
+            
             <p className="text-lg md:text-xl max-w-3xl mx-auto mb-8 drop-shadow-md">
               
             </p>
