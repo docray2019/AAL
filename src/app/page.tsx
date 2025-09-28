@@ -19,7 +19,7 @@ export default function Home() {
       </video>
       <div className="absolute top-0 left-0 w-full h-full bg-black/50 z-10" />
 
-      <header className="relative z-20 w-full p-4">
+      <header className="relative z-20 w-full p-4 flex justify-between items-start">
         <div className="flex flex-col items-start gap-2">
           <Image
             src="/image/IAlogoAAL.png"
@@ -38,6 +38,12 @@ export default function Home() {
             className="h-auto w-auto object-contain opacity-75"
           />
         </div>
+        <Button asChild size="lg" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
+          <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
+            Adhésion
+            <ArrowRight className="ml-2 h-5 w-5" />
+          </Link>
+        </Button>
       </header>
 
       <div className="relative z-20 flex flex-grow items-center justify-center text-center text-white">
@@ -48,12 +54,6 @@ export default function Home() {
               
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <Button asChild size="lg" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
-                <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
-                  Adhésion
-                  <ArrowRight className="ml-2 h-5 w-5" />
-                </Link>
-              </Button>
               <Button asChild size="lg" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
                 <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal" target="_blank" rel="noopener noreferrer">
                    Bureau : contacter votre élu URPS
