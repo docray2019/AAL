@@ -67,10 +67,10 @@ export default function Home() {
         </div>
       </div>
       <div className="relative z-20 w-full p-4 flex justify-end">
-        <Button asChild size="sm" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
+        <Button asChild size="sm" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20 h-8 px-2 text-xs">
           <Link href="https://syndicatavenirspe.fr/" target="_blank" rel="noopener noreferrer">
             AVENIR-Spé
-            <Star className="ml-2 h-4 w-4" />
+            <Star className="ml-2 h-3 w-3" />
           </Link>
         </Button>
       </div>
