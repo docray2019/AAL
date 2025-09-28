@@ -1,7 +1,7 @@
 'use client';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { ArrowRight, User, Newspaper, MessageSquare } from 'lucide-react';
+import { ArrowRight, User, Newspaper, MessageSquare, Star } from 'lucide-react';
 import Image from 'next/image';
 
 export default function Home() {
@@ -76,6 +76,12 @@ export default function Home() {
                 <Link href="#" target="_blank" rel="noopener noreferrer">
                   Groupes de discussion
                   <MessageSquare className="ml-2 h-5 w-5" />
+                </Link>
+              </Button>
+              <Button asChild size="lg" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
+                <Link href="#" target="_blank" rel="noopener noreferrer">
+                  AVENIR-Spé
+                  <Star className="ml-2 h-5 w-5" />
                 </Link>
               </Button>
             </div>
