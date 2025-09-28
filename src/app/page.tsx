@@ -83,9 +83,9 @@ export default function Home() {
           </div>
           
           <div className="flex-1 flex justify-end">
-             <div className="flex flex-col items-center gap-1 text-white text-xs">
-                <span>Login : LEBLOC</span>
-                <span>MDP : Brux@2026</span>
+             <div className="flex flex-col items-center gap-1 text-xs">
+                <span className="bg-yellow-400 text-black px-2 py-1 rounded">Login : LEBLOC</span>
+                <span className="bg-yellow-400 text-black px-2 py-1 rounded">MDP : Brux@2026</span>
                 <Link href="https://aal-syngof-ucdf-lebloc-kosmotg.com/login" target="_blank" rel="noopener noreferrer">
                   <div className="p-1 bg-white rounded-md mt-1">
                       <Image
@@ -96,7 +96,7 @@ export default function Home() {
                       />
                   </div>
                 </Link>
-                <span>Operation Bruxelles</span>
+                <span className="bg-yellow-400 text-black px-2 py-1 rounded">Operation Bruxelles</span>
              </div>
           </div>
        </div>
