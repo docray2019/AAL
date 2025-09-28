@@ -25,16 +25,16 @@ export default function Home() {
             <Image
               src="/image/IAlogoAAL.png"
               alt="IA AAL Logo"
-              width={200}
-              height={200}
+              width={100}
+              height={100}
               priority
               className="h-auto w-auto object-contain opacity-75"
             />
             <Image
               src="/image/titreaal.png"
               alt="AAL Logo"
-              width={125}
-              height={25}
+              width={100}
+              height={100}
               priority
               className="h-auto w-auto object-contain opacity-75"
             />
@@ -63,15 +63,15 @@ export default function Home() {
               <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80">
                 <Link href="https://aal-syngof-ucdf-lebloc-kosmotg.com/login" target="_blank" rel="noopener noreferrer">
                   Groupes de discussion
-                  <MessageSquare className="ml-2 h-5 w-5" />
+                  <MessageSquare className="ml-2 h-3 w-3" />
                 </Link>
               </Button>
               <div className="mt-4 p-2 bg-white rounded-md">
                 <Image
                     src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://aal-syngof-ucdf-lebloc-kosmotg.com/login"
                     alt="QR Code pour les groupes de discussion"
-                    width={150}
-                    height={150}
+                    width={75}
+                    height={75}
                 />
               </div>
             </div>
