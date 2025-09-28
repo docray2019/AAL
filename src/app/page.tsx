@@ -19,7 +19,7 @@ export default function Home() {
       </video>
       <div className="absolute top-0 left-0 w-full h-full bg-black/50 z-10" />
 
-      <header className="relative z-20 w-full p-4 flex justify-between items-center pr-8">
+      <header className="relative z-20 w-full p-4 flex justify-between items-start pr-8">
         <div className="flex-shrink-0">
           <div className="flex flex-col items-start gap-2">
             <Image
@@ -40,13 +40,21 @@ export default function Home() {
             />
           </div>
         </div>
-        <div className="ml-auto">
+        <div className="flex items-center gap-4">
             <Button asChild size="lg" variant="outline" className="bg-white/20 border-white text-white hover:bg-white/40 opacity-70">
               <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
                 Adhésion
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Link>
             </Button>
+            <div className="p-1 bg-white rounded-md">
+              <Image
+                  src="https://api.qrserver.com/v1/create-qr-code/?size=75x75&data=https://studio--studio-3906559617-d4278.us-central1.hosted.app/"
+                  alt="QR Code"
+                  width={75}
+                  height={75}
+              />
+            </div>
         </div>
       </header>
 
@@ -64,14 +72,6 @@ export default function Home() {
                   Groupes de discussion
                   <MessageSquare className="ml-2 h-3 w-3" />
               </Button>
-              <div className="mt-4 p-2 bg-white rounded-md">
-                <Image
-                    src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://aal-syngof-ucdf-lebloc-kosmotg.com/login"
-                    alt="QR Code pour les groupes de discussion"
-                    width={75}
-                    height={75}
-                />
-              </div>
             </div>
           </div>
         </div>
