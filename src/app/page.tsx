@@ -50,7 +50,7 @@ export default function Home() {
 
       <div className="relative z-20 flex flex-grow flex-col items-center justify-center text-center text-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+          <div className="flex flex-wrap justify-center gap-4">
             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
               <Link href="https://www.syndicat-aal.fr/actualite" target="_blank" rel="noopener noreferrer">
                 Actualités
