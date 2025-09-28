@@ -43,7 +43,7 @@ export default function Home() {
         <div className="flex flex-col items-center gap-1 text-white text-xs">
           <div className="p-1 bg-white rounded-md">
             <Image
-              src="https://api.qrserver.com/v1/create-qr-code/?size=75x75&data=https://studio--studio-3906559617-d4278.us-central1.hosted.app/"
+              src="https://api.qrserver.com/v1/create-qr-code/?size=75x75&data=https://aal-syngof-ucdf-lebloc-kosmotg.com/login"
               alt="QR Code"
               width={75}
               height={75}
