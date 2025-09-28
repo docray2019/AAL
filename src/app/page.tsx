@@ -25,8 +25,8 @@ export default function Home() {
             <Image
               src="/image/IAlogoAAL.png"
               alt="IA AAL Logo"
-              width={100}
-              height={100}
+              width={200}
+              height={200}
               priority
               className="h-auto w-auto object-contain opacity-75"
             />
@@ -60,11 +60,9 @@ export default function Home() {
               </Link>
             </Button>
             <div className="flex flex-col items-center gap-4">
-              <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80">
-                <Link href="https://aal-syngof-ucdf-lebloc-kosmotg.com/login" target="_blank" rel="noopener noreferrer">
+              <Button variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80" disabled>
                   Groupes de discussion
                   <MessageSquare className="ml-2 h-3 w-3" />
-                </Link>
               </Button>
               <div className="mt-4 p-2 bg-white rounded-md">
                 <Image
@@ -92,12 +90,6 @@ export default function Home() {
             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60">
               <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=PRESIDENT" target="_blank" rel="noopener noreferrer">
                 Bureau
-                <User className="ml-2 h-5 w-5" />
-              </Link>
-            </Button>
-            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60">
-              <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=ELUS%20AAL%20EN%20R%C3%89GION" target="_blank" rel="noopener noreferrer">
-                Élus AAL
                 <User className="ml-2 h-5 w-5" />
               </Link>
             </Button>
