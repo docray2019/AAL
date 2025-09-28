@@ -41,12 +41,6 @@ export default function Home() {
           </div>
         </div>
         <div className="flex items-center gap-4">
-            <Button asChild size="lg" variant="outline" className="bg-white/20 border-white text-white hover:bg-white/40 opacity-70">
-              <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
-                Adhésion
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Link>
-            </Button>
             <div className="p-1 bg-white rounded-md">
               <Image
                   src="https://api.qrserver.com/v1/create-qr-code/?size=75x75&data=https://studio--studio-3906559617-d4278.us-central1.hosted.app/"
@@ -76,23 +70,36 @@ export default function Home() {
           </div>
         </div>
       </div>
-      <div className="relative z-20 w-full p-4 flex justify-end">
-        <Button asChild size="sm" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/50 h-8 px-2 text-xs">
-          <Link href="https://syndicatavenirspe.fr/" target="_blank" rel="noopener noreferrer">
-            AVENIR-Spé
-            <Star className="ml-2 h-3 w-3" />
-          </Link>
-        </Button>
-      </div>
+      
        <footer className="relative z-20 w-full p-8 text-center text-white space-y-4">
-        <h2 className="text-2xl font-bold">Contact</h2>
-        <div className="flex justify-center gap-4">
-            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60">
-              <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=PRESIDENT" target="_blank" rel="noopener noreferrer">
-                Bureau
-                <User className="ml-2 h-5 w-5" />
-              </Link>
-            </Button>
+        <div className="flex justify-between items-end w-full">
+            <div className="flex-1 flex justify-start">
+              <Button asChild size="lg" variant="outline" className="bg-white/20 border-white text-white hover:bg-white/40 opacity-70">
+                <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
+                  Adhésion
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                </Link>
+              </Button>
+            </div>
+            <div className="flex-1 flex flex-col items-center">
+              <h2 className="text-2xl font-bold">Contact</h2>
+              <div className="flex justify-center gap-4 mt-2">
+                  <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60">
+                    <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=PRESIDENT" target="_blank" rel="noopener noreferrer">
+                      Bureau
+                      <User className="ml-2 h-5 w-5" />
+                    </Link>
+                  </Button>
+              </div>
+            </div>
+            <div className="flex-1 flex justify-end">
+              <Button asChild size="sm" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/50 h-8 px-2 text-xs">
+                <Link href="https://syndicatavenirspe.fr/" target="_blank" rel="noopener noreferrer">
+                  AVENIR-Spé
+                  <Star className="ml-2 h-3 w-3" />
+                </Link>
+              </Button>
+            </div>
         </div>
       </footer>
     </div>
