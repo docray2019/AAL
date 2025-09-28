@@ -2,16 +2,6 @@
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
-import { Card, CardContent } from '@/components/ui/card';
-import { Newspaper, Users, Briefcase } from 'lucide-react';
-import {
-  Sheet,
-  SheetContent,
-  SheetHeader,
-  SheetTitle,
-  SheetTrigger,
-} from '@/components/ui/sheet';
-import AdhesionPage from '../adhesion/page';
 
 export default function Home() {
   return (
@@ -37,7 +27,7 @@ export default function Home() {
               Votre partenaire pour la défense et la promotion de vos droits professionnels.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <Button asChild size="lg" variant="outline" className="bg-transparent border-2 border-white text-white hover:bg-white/10 hover:text-white">
+              <Button asChild size="lg" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
                 <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
                   Adhésion
                   <ArrowRight className="ml-2 h-5 w-5" />
