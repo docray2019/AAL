@@ -20,14 +20,14 @@ export default function Home() {
       <div className="absolute top-0 left-0 w-full h-full bg-black/50 z-10" />
 
       <header className="relative z-20 w-full p-4">
-        <div className="flex justify-center items-center gap-4">
+        <div className="flex justify-center items-center gap-4 h-24">
             <Image
               src="/image/titreaal.png"
               alt="AAL Logo"
               width={1000}
               height={200}
               priority
-              className="w-auto h-auto max-w-[80%] object-contain opacity-75"
+              className="h-full w-auto object-contain opacity-75"
             />
              <Image
               src="/image/IAlogoAAL.png"
@@ -35,7 +35,7 @@ export default function Home() {
               width={150}
               height={150}
               priority
-              className="w-auto h-auto max-w-[15%] object-contain opacity-75"
+              className="h-full w-auto object-contain opacity-75"
             />
         </div>
       </header>
