@@ -19,14 +19,14 @@ export default function Home() {
       </video>
       <div className="absolute top-0 left-0 w-full h-full bg-black/50 z-10" />
 
-      <header className="relative z-20 w-full p-4 flex justify-between items-center">
+      <header className="relative z-20 w-full p-4 flex justify-between items-center pr-8">
         <div className="flex items-center gap-4">
           <div className="flex flex-col items-start gap-2">
             <Image
               src="/image/IAlogoAAL.png"
               alt="IA AAL Logo"
               width={200}
-              height={200}
+              height={260}
               priority
               className="h-auto w-auto object-contain opacity-75"
             />
@@ -50,7 +50,7 @@ export default function Home() {
 
       <div className="relative z-20 flex flex-grow flex-col items-center justify-center text-center text-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-wrap justify-center gap-4">
+          <div className="flex flex-col items-center gap-4">
             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
               <Link href="https://www.syndicat-aal.fr/actualite" target="_blank" rel="noopener noreferrer">
                 Actualités
