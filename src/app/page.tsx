@@ -84,7 +84,9 @@ export default function Home() {
           
           <div className="flex-1 flex justify-end">
              <div className="flex flex-col items-center gap-1 text-white text-xs">
-                <div className="p-1 bg-white rounded-md">
+                <span>Login : LEBLOC</span>
+                <span>MDP : Brux@2026</span>
+                <div className="p-1 bg-white rounded-md mt-1">
                     <Image
                       src="https://api.qrserver.com/v1/create-qr-code/?size=75x75&data=https://aal-syngof-ucdf-lebloc-kosmotg.com/login"
                       alt="QR Code pour connexion"
@@ -92,7 +94,7 @@ export default function Home() {
                       height={75}
                     />
                 </div>
-                <span>connexion membres</span>
+                <span>Operation Bruxelles</span>
              </div>
           </div>
        </div>
