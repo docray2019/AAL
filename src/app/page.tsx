@@ -25,8 +25,8 @@ export default function Home() {
             <Image
               src="/image/IAlogoAAL.png"
               alt="IA AAL Logo"
-              width={100}
-              height={100}
+              width={200}
+              height={200}
               priority
               className="h-auto w-auto object-contain opacity-75"
             />
@@ -41,7 +41,7 @@ export default function Home() {
           </div>
         </div>
         <div className="ml-auto">
-            <Button asChild size="lg" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20 opacity-70">
+            <Button asChild size="lg" variant="outline" className="bg-white/20 border-white text-white hover:bg-white/40 opacity-70">
               <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
                 Adhésion
                 <ArrowRight className="ml-2 h-5 w-5" />
@@ -53,23 +53,33 @@ export default function Home() {
       <div className="relative z-20 flex flex-grow flex-col items-center justify-center text-center text-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col items-center gap-4">
-            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80">
               <Link href="https://www.syndicat-aal.fr/actualite" target="_blank" rel="noopener noreferrer">
                 Actualités
                 <Newspaper className="ml-2 h-5 w-5" />
               </Link>
             </Button>
-            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
-              <Link href="#" target="_blank" rel="noopener noreferrer">
-                Groupes de discussion
-                <MessageSquare className="ml-2 h-5 w-5" />
-              </Link>
-            </Button>
+            <div className="flex flex-col items-center gap-4">
+              <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80">
+                <Link href="https://aal-syngof-ucdf-lebloc-kosmotg.com/login" target="_blank" rel="noopener noreferrer">
+                  Groupes de discussion
+                  <MessageSquare className="ml-2 h-5 w-5" />
+                </Link>
+              </Button>
+              <div className="mt-4 p-2 bg-white rounded-md">
+                <Image
+                    src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://aal-syngof-ucdf-lebloc-kosmotg.com/login"
+                    alt="QR Code pour les groupes de discussion"
+                    width={150}
+                    height={150}
+                />
+              </div>
+            </div>
           </div>
         </div>
       </div>
       <div className="relative z-20 w-full p-4 flex justify-end">
-        <Button asChild size="sm" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20 h-8 px-2 text-xs">
+        <Button asChild size="sm" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/50 h-8 px-2 text-xs">
           <Link href="https://syndicatavenirspe.fr/" target="_blank" rel="noopener noreferrer">
             AVENIR-Spé
             <Star className="ml-2 h-3 w-3" />
@@ -79,13 +89,13 @@ export default function Home() {
        <footer className="relative z-20 w-full p-8 text-center text-white space-y-4">
         <h2 className="text-2xl font-bold">Contact</h2>
         <div className="flex justify-center gap-4">
-            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60">
               <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=PRESIDENT" target="_blank" rel="noopener noreferrer">
                 Bureau
                 <User className="ml-2 h-5 w-5" />
               </Link>
             </Button>
-            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60">
               <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=ELUS%20AAL%20EN%20R%C3%89GION" target="_blank" rel="noopener noreferrer">
                 Élus AAL
                 <User className="ml-2 h-5 w-5" />
