@@ -1,7 +1,7 @@
 'use client';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { ArrowRight, User, Newspaper, MessageSquare, Star, Shield } from 'lucide-react';
+import { ArrowRight, User, Newspaper, MessageSquare, Shield } from 'lucide-react';
 import Image from 'next/image';
 
 export default function Home() {
@@ -43,8 +43,8 @@ export default function Home() {
         <div className="flex flex-col items-center gap-1 text-white text-xs">
           <div className="p-1 bg-white rounded-md">
             <Image
-              src="https://api.qrserver.com/v1/create-qr-code/?size=75x75&data=https://aal-syngof-ucdf-lebloc-kosmotg.com/login"
-              alt="QR Code"
+              src="https://api.qrserver.com/v1/create-qr-code/?size=75x75&data=https://studio--studio-3906559617-d4278.us-central1.hosted.app/"
+              alt="QR Code pour partager l'appli"
               width={75}
               height={75}
             />
@@ -83,6 +83,17 @@ export default function Home() {
           </div>
           
           <div className="flex-1 flex justify-end">
+             <div className="flex flex-col items-center gap-1 text-white text-xs">
+                <div className="p-1 bg-white rounded-md">
+                    <Image
+                      src="https://api.qrserver.com/v1/create-qr-code/?size=75x75&data=https://aal-syngof-ucdf-lebloc-kosmotg.com/login"
+                      alt="QR Code pour connexion"
+                      width={75}
+                      height={75}
+                    />
+                </div>
+                <span>connexion membres</span>
+             </div>
           </div>
        </div>
 
