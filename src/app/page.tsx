@@ -20,23 +20,23 @@ export default function Home() {
       <div className="absolute top-0 left-0 w-full h-full bg-black/50 z-10" />
 
       <header className="relative z-20 w-full p-4">
-        <div className="flex justify-center items-center gap-4 h-24">
-            <Image
-              src="/image/titreaal.png"
-              alt="AAL Logo"
-              width={1000}
-              height={200}
-              priority
-              className="h-full w-auto object-contain opacity-75"
-            />
-             <Image
-              src="/image/IAlogoAAL.png"
-              alt="IA AAL Logo"
-              width={150}
-              height={150}
-              priority
-              className="h-full w-auto object-contain opacity-75"
-            />
+        <div className="flex flex-col items-start gap-2">
+          <Image
+            src="/image/IAlogoAAL.png"
+            alt="IA AAL Logo"
+            width={100}
+            height={100}
+            priority
+            className="h-auto w-auto object-contain opacity-75"
+          />
+          <Image
+            src="/image/titreaal.png"
+            alt="AAL Logo"
+            width={500}
+            height={100}
+            priority
+            className="h-auto w-auto object-contain opacity-75"
+          />
         </div>
       </header>
 
