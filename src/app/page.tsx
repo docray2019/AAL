@@ -82,27 +82,21 @@ export default function Home() {
           </div>
           
           <div className="flex-1 flex justify-end">
-             <Button asChild size="lg" variant="outline" className="bg-white/20 border-white text-white hover:bg-white/40 opacity-70">
-              <Link href="https://syndicatavenirspe.fr/" target="_blank" rel="noopener noreferrer">
-                AVENIR-Spé
-                <Star className="ml-2 h-3 w-3" />
-              </Link>
-            </Button>
           </div>
        </div>
 
        <footer className="relative z-20 w-full p-8 text-center text-white space-y-4">
-         <h2 className="text-2xl font-bold">Contact</h2>
+         <h2 className="text-2xl font-bold">Contacter</h2>
          <div className="flex justify-center gap-4 mt-2">
              <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60">
                <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=PRESIDENT" target="_blank" rel="noopener noreferrer">
-                 Bureau
+                 Bureau AAL
                  <User className="ml-2 h-5 w-5" />
                </Link>
              </Button>
              <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60">
                 <Link href="https://www.syndicat-aal.fr/content/11-elus-aal" target="_blank" rel="noopener noreferrer">
-                    Élu AAL
+                    Élus régionaux AAL
                     <Shield className="ml-2 h-5 w-5" />
                 </Link>
              </Button>
