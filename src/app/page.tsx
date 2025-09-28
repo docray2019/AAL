@@ -63,14 +63,16 @@ export default function Home() {
                 <MessageSquare className="ml-2 h-5 w-5" />
               </Link>
             </Button>
-             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
-              <Link href="https://syndicatavenirspe.fr/" target="_blank" rel="noopener noreferrer">
-                AVENIR-Spé
-                <Star className="ml-2 h-5 w-5" />
-              </Link>
-            </Button>
           </div>
         </div>
+      </div>
+      <div className="relative z-20 w-full p-4 flex justify-end">
+        <Button asChild size="sm" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
+          <Link href="https://syndicatavenirspe.fr/" target="_blank" rel="noopener noreferrer">
+            AVENIR-Spé
+            <Star className="ml-2 h-4 w-4" />
+          </Link>
+        </Button>
       </div>
        <footer className="relative z-20 w-full p-8 text-center text-white space-y-4">
         <h2 className="text-2xl font-bold">Contact</h2>
