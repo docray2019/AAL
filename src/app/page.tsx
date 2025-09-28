@@ -25,16 +25,8 @@ export default function Home() {
             <Image
               src="/image/IAlogoAAL.png"
               alt="IA AAL Logo"
-              width={50}
-              height={50}
-              priority
-              className="h-auto w-auto object-contain opacity-75"
-            />
-            <Image
-              src="/image/titreaal.png"
-              alt="AAL Logo"
-              width={100}
-              height={100}
+              width={25}
+              height={25}
               priority
               className="h-auto w-auto object-contain opacity-75"
             />
