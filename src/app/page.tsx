@@ -52,12 +52,6 @@ export default function Home() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
-              <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=ELUS%20AAL%20EN%20R%C3%89GION" target="_blank" rel="noopener noreferrer">
-                Contacter vos élus AAL
-                <User className="ml-2 h-5 w-5" />
-              </Link>
-            </Button>
-            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
               <Link href="https://www.syndicat-aal.fr/actualite" target="_blank" rel="noopener noreferrer">
                 Actualités
                 <Newspaper className="ml-2 h-5 w-5" />
