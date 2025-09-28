@@ -1,7 +1,7 @@
 'use client';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { ArrowRight, User, Newspaper, MessageSquare, Star } from 'lucide-react';
+import { ArrowRight, User, Newspaper, MessageSquare, Star, Shield } from 'lucide-react';
 import Image from 'next/image';
 
 export default function Home() {
@@ -25,8 +25,8 @@ export default function Home() {
             <Image
               src="/image/IAlogoAAL.png"
               alt="IA AAL Logo"
-              width={200}
-              height={200}
+              width={100}
+              height={100}
               priority
               className="h-auto w-auto object-contain opacity-75"
             />
@@ -99,6 +99,12 @@ export default function Home() {
                  Bureau
                  <User className="ml-2 h-5 w-5" />
                </Link>
+             </Button>
+             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60">
+                <Link href="https://www.syndicat-aal.fr/content/11-elus-aal" target="_blank" rel="noopener noreferrer">
+                    Élu AAL
+                    <Shield className="ml-2 h-5 w-5" />
+                </Link>
              </Button>
          </div>
       </footer>
