@@ -1,7 +1,7 @@
 'use client';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, User } from 'lucide-react';
 
 export default function Home() {
   return (
@@ -31,6 +31,12 @@ export default function Home() {
                 <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
                   Adhésion
                   <ArrowRight className="ml-2 h-5 w-5" />
+                </Link>
+              </Button>
+              <Button asChild size="lg" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
+                <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal" target="_blank" rel="noopener noreferrer">
+                   Bureau : contacter votre élu URPS
+                  <User className="ml-2 h-5 w-5" />
                 </Link>
               </Button>
             </div>
