@@ -79,7 +79,7 @@ export default function Home() {
                 </Link>
               </Button>
               <Button asChild size="lg" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
-                <Link href="#" target="_blank" rel="noopener noreferrer">
+                <Link href="https://syndicatavenirspe.fr/" target="_blank" rel="noopener noreferrer">
                   AVENIR-Spé
                   <Star className="ml-2 h-5 w-5" />
                 </Link>
