@@ -20,7 +20,7 @@ export default function Home() {
       <div className="absolute top-0 left-0 w-full h-full bg-black/50 z-10" />
 
       <header className="relative z-20 w-full p-4 flex justify-between items-center pr-8">
-        <div className="flex items-center gap-4">
+        <div className="flex-shrink-0">
           <div className="flex flex-col items-start gap-2">
             <Image
               src="/image/IAlogoAAL.png"
@@ -40,12 +40,14 @@ export default function Home() {
             />
           </div>
         </div>
-        <Button asChild size="lg" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20 bg-opacity-70">
-          <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
-            Adhésion
-            <ArrowRight className="ml-2 h-5 w-5" />
-          </Link>
-        </Button>
+        <div className="ml-auto">
+            <Button asChild size="lg" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20 bg-opacity-70">
+              <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
+                Adhésion
+                <ArrowRight className="ml-2 h-5 w-5" />
+              </Link>
+            </Button>
+        </div>
       </header>
 
       <div className="relative z-20 flex flex-grow flex-col items-center justify-center text-center text-white">
