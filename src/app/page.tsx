@@ -22,11 +22,12 @@ export default function Home() {
       <header className="relative z-20 w-full p-4 bg-black/30">
         <div className="container mx-auto flex justify-center">
           <Image
-            src="https://www.syndicat-aal.fr/img/cms/aal-logo2x.png"
+            src="https://www.syndicat-aal.fr/img/cms/aal-logo-baseline-2x.png"
             alt="AAL Logo"
-            width={120}
-            height={40}
+            width={600}
+            height={120}
             priority
+            className="w-auto h-auto max-w-full"
           />
         </div>
       </header>
