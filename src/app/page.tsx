@@ -48,53 +48,42 @@ export default function Home() {
         </Button>
       </header>
 
-      <div className="relative z-20 flex flex-grow items-center justify-center text-center text-white">
+      <div className="relative z-20 flex flex-grow flex-col items-center justify-center text-center text-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          {/* Content can go here if needed in the future */}
+          <div className="flex flex-wrap items-center justify-center gap-4">
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
+              <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=PRESIDENT" target="_blank" rel="noopener noreferrer">
+                Contacter le bureau
+                <User className="ml-2 h-5 w-5" />
+              </Link>
+            </Button>
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
+              <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=ELUS%20AAL%20EN%20R%C3%89GION" target="_blank" rel="noopener noreferrer">
+                Contacter vos élus AAL
+                <User className="ml-2 h-5 w-5" />
+              </Link>
+            </Button>
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
+              <Link href="https://www.syndicat-aal.fr/actualite" target="_blank" rel="noopener noreferrer">
+                Actualités
+                <Newspaper className="ml-2 h-5 w-5" />
+              </Link>
+            </Button>
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
+              <Link href="#" target="_blank" rel="noopener noreferrer">
+                Groupes de discussion
+                <MessageSquare className="ml-2 h-5 w-5" />
+              </Link>
+            </Button>
+             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
+              <Link href="https://syndicatavenirspe.fr/" target="_blank" rel="noopener noreferrer">
+                AVENIR-Spé
+                <Star className="ml-2 h-5 w-5" />
+              </Link>
+            </Button>
+          </div>
         </div>
       </div>
-      
-      <footer className="relative z-20 w-full p-4 text-white">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="flex flex-col items-center gap-6">
-                <div className="flex flex-wrap items-center justify-center gap-4">
-                     <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
-                        <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=PRESIDENT" target="_blank" rel="noopener noreferrer">
-                        Contacter le bureau
-                        <User className="ml-2 h-5 w-5" />
-                        </Link>
-                    </Button>
-                    <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
-                        <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=ELUS%20AAL%20EN%20R%C3%89GION" target="_blank" rel="noopener noreferrer">
-                        Contacter vos élus AAL
-                        <User className="ml-2 h-5 w-5" />
-                        </Link>
-                    </Button>
-                </div>
-                <div className="w-1/2 border-t border-white/20"></div>
-                <div className="flex flex-wrap items-center justify-center gap-4">
-                    <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
-                        <Link href="https://www.syndicat-aal.fr/actualite" target="_blank" rel="noopener noreferrer">
-                        Actualités
-                        <Newspaper className="ml-2 h-5 w-5" />
-                        </Link>
-                    </Button>
-                    <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
-                        <Link href="#" target="_blank" rel="noopener noreferrer">
-                        Groupes de discussion
-                        <MessageSquare className="ml-2 h-5 w-5" />
-                        </Link>
-                    </Button>
-                    <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
-                        <Link href="https://syndicatavenirspe.fr/" target="_blank" rel="noopener noreferrer">
-                        AVENIR-Spé
-                        <Star className="ml-2 h-5 w-5" />
-                        </Link>
-                    </Button>
-                </div>
-            </div>
-          </div>
-      </footer>
     </div>
   );
 }
