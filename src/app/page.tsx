@@ -21,7 +21,7 @@ export default function Home() {
 
       <header className="relative z-20 w-full p-4">
         <Image
-          src="/image/logoaal.png"
+          src="/image/titreaal.png"
           alt="AAL Logo"
           width={1200}
           height={240}
