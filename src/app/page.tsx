@@ -84,8 +84,22 @@ export default function Home() {
           </div>
         </div>
       </div>
-       <footer className="relative z-20 w-full p-4 text-center text-white">
+       <footer className="relative z-20 w-full p-4 text-center text-white space-y-4">
         <h2 className="text-2xl font-bold">Contact</h2>
+        <div className="flex justify-center gap-4">
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
+              <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=PRESIDENT" target="_blank" rel="noopener noreferrer">
+                Bureau
+                <User className="ml-2 h-5 w-5" />
+              </Link>
+            </Button>
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
+              <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=ELUS%20AAL%20EN%20R%C3%89GION" target="_blank" rel="noopener noreferrer">
+                Élus AAL
+                <User className="ml-2 h-5 w-5" />
+              </Link>
+            </Button>
+        </div>
       </footer>
     </div>
   );
