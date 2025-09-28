@@ -28,6 +28,12 @@ const nextConfig: NextConfig = {
         port: '',
         pathname: '/**',
       },
+      {
+        protocol: 'https',
+        hostname: 'www.syndicat-aal.fr',
+        port: '',
+        pathname: '/**',
+      }
     ],
   },
 };

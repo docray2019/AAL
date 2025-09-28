@@ -2,10 +2,11 @@
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { ArrowRight, User } from 'lucide-react';
+import Image from 'next/image';
 
 export default function Home() {
   return (
-    <div className="relative min-h-screen">
+    <div className="relative min-h-screen flex flex-col">
       <video
         autoPlay
         loop
@@ -17,7 +18,20 @@ export default function Home() {
         Your browser does not support the video tag.
       </video>
       <div className="absolute top-0 left-0 w-full h-full bg-black/50 z-10" />
-      <div className="relative z-20 flex items-center justify-center min-h-screen text-center text-white">
+
+      <header className="relative z-20 w-full p-4 bg-black/30">
+        <div className="container mx-auto flex justify-center">
+          <Image
+            src="https://www.syndicat-aal.fr/img/cms/aal-logo2x.png"
+            alt="AAL Logo"
+            width={120}
+            height={40}
+            priority
+          />
+        </div>
+      </header>
+
+      <div className="relative z-20 flex flex-grow items-center justify-center text-center text-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-4xl md:text-5xl font-bold tracking-tight mb-4 drop-shadow-lg">
