@@ -24,7 +24,7 @@ export default function Home() {
               AAL
             </h1>
             <p className="text-lg md:text-xl max-w-3xl mx-auto mb-8 drop-shadow-md">
-              Votre partenaire pour la défense et la promotion de vos droits professionnels.
+              
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Button asChild size="lg" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
