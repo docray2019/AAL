@@ -23,7 +23,7 @@ export default function Home() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
              <Image
-                src="/images/aal-logo-baseline-2x.png"
+                src="/images/logoaal.png"
                 alt="AAL Logo"
                 width={600}
                 height={120}
