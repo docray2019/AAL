@@ -50,7 +50,7 @@ export default function Home() {
 
       <div className="relative z-20 flex flex-grow flex-col items-center justify-center text-center text-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-wrap items-center justify-center gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
               <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=PRESIDENT" target="_blank" rel="noopener noreferrer">
                 Contacter le bureau
@@ -84,6 +84,9 @@ export default function Home() {
           </div>
         </div>
       </div>
+       <footer className="relative z-20 w-full p-4 text-center text-white">
+        <h2 className="text-2xl font-bold">Contact</h2>
+      </footer>
     </div>
   );
 }
