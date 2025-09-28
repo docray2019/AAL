@@ -55,8 +55,8 @@ export default function Home() {
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Button asChild size="lg" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20">
-                <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=Loic%20KERDILES" target="_blank" rel="noopener noreferrer">
-                   Bureau : contacter votre élu URPS
+                <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=Conseil%20d'Administration" target="_blank" rel="noopener noreferrer">
+                   Contacter le bureau
                   <User className="ml-2 h-5 w-5" />
                 </Link>
               </Button>
