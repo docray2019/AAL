@@ -19,17 +19,20 @@ export default function Home() {
       </video>
       <div className="absolute top-0 left-0 w-full h-full bg-black/50 z-10" />
 
+      <header className="relative z-20 w-full p-4">
+        <Image
+          src="/image/logoaal.png"
+          alt="AAL Logo"
+          width={1200}
+          height={240}
+          priority
+          className="w-full h-auto object-contain opacity-75"
+        />
+      </header>
+
       <div className="relative z-20 flex flex-grow items-center justify-center text-center text-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-             <Image
-                src="/images/logoaal.png"
-                alt="AAL Logo"
-                width={600}
-                height={120}
-                priority
-                className="w-auto h-auto max-w-full mb-8 mx-auto"
-             />
             <h1 className="text-4xl md:text-5xl font-bold tracking-tight mb-4 drop-shadow-lg">
               AAL
             </h1>
