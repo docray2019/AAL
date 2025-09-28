@@ -25,8 +25,8 @@ export default function Home() {
             <Image
               src="/image/IAlogoAAL.png"
               alt="IA AAL Logo"
-              width={200}
-              height={260}
+              width={100}
+              height={100}
               priority
               className="h-auto w-auto object-contain opacity-75"
             />
@@ -41,7 +41,7 @@ export default function Home() {
           </div>
         </div>
         <div className="ml-auto">
-            <Button asChild size="lg" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20 bg-opacity-70">
+            <Button asChild size="lg" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/20 opacity-70">
               <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
                 Adhésion
                 <ArrowRight className="ml-2 h-5 w-5" />
