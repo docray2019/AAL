@@ -72,9 +72,9 @@ export default function Home() {
         </div>
       </div>
       
-       <div className="relative z-20 w-full px-8 pb-8 flex justify-between items-center">
+       <div className="relative z-20 w-full px-8 pb-8 flex justify-between items-end">
           <div className="flex-1 flex justify-start">
-            <Button asChild size="lg" variant="outline" className="bg-white/20 border-white text-white hover:bg-white/40 opacity-70">
+            <Button asChild size="lg" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80">
               <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
                 Adhésion
                 <ArrowRight className="ml-2 h-5 w-5" />
