@@ -8,7 +8,7 @@ export default function Home() {
   return (
     <div className="relative min-h-screen flex flex-col">
       <Image
-        src="/image/aalfondecran3.png"
+        src="/image/aalfondecran.png"
         alt="Fond d'écran AAL"
         fill
         className="absolute top-0 left-0 w-full h-full object-cover z-0"
@@ -18,19 +18,19 @@ export default function Home() {
       <div className="absolute top-0 left-0 w-full h-full bg-black/50 z-10" />
 
       <header className="relative z-20 w-full p-4 flex justify-between items-center px-8">
-        <div className="w-[85px] h-[85px] flex-shrink-0">
+        <div className="flex flex-col items-center justify-center w-[85px] h-[85px]">
           <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
             <Image
               src="/image/IAlogoAAL.png"
               alt="IA AAL Logo"
-              width={85}
-              height={85}
+              width={42}
+              height={42}
               priority
               className="object-contain opacity-75"
             />
           </Link>
         </div>
-        <div className="flex flex-col items-center gap-1 text-white text-xs w-[85px]">
+        <div className="flex flex-col items-center justify-center w-[85px] h-[85px] text-white text-xs text-center gap-1">
           <div className="p-1 bg-white rounded-md">
             <Image
               src="https://api.qrserver.com/v1/create-qr-code/?size=75x75&data=https://studio--studio-3906559617-d4278.us-central1.hosted.app/"
