@@ -5,6 +5,9 @@ import { Toaster } from '@/components/ui/toaster';
 export const metadata: Metadata = {
   title: 'Syndicat AAL Info',
   description: 'Informational and membership app for the Syndicat AAL',
+  icons: {
+    icon: '/image/IAlogoAAL.png',
+  },
 };
 
 export default function RootLayout({

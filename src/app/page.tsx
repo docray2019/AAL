@@ -100,7 +100,7 @@ export default function Home() {
         <Button variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80" style={{ width: '30px', height: '20px', padding: '0.5rem', fontSize: '0.6rem' }}>
           Avis
         </Button>
-        <Button variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80" style={{ width: '30px', height: '20px', padding: '0.5rem', fontSize: '0.6rem' }}>
+        <Button variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80" style={{ width: '45px', height: '20px', padding: '0.5rem', fontSize: '0.6rem' }}>
           Installer
         </Button>
       </div>
