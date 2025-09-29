@@ -13,22 +13,24 @@ export default function Home() {
         fill
         className="absolute top-0 left-0 w-full h-full object-cover z-0"
         priority
+        sizes="100vw"
       />
       <div className="absolute top-0 left-0 w-full h-full bg-black/50 z-10" />
 
       <header className="relative z-20 w-full p-4 flex justify-between items-start pr-8">
         <div className="flex-shrink-0">
           <div className="flex flex-col items-start gap-2">
-            <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
-              <Image
-                src="/image/IAlogoAAL.png"
-                alt="IA AAL Logo"
-                width={30}
-                height={37.5}
-                priority
-                className="h-auto w-auto object-contain opacity-75"
-              />
-            </Link>
+          <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
+            <Image
+              src="/image/IAlogoAAL.png"
+              alt="IA AAL Logo"
+              width={50}
+              height={50}
+              priority
+              className="h-[50px] w-[50px] object-contain opacity-75"
+              sizes="50px"
+            />
+          </Link>
           </div>
         </div>
         <div className="flex flex-col items-center gap-1 text-white text-xs">
@@ -65,12 +67,7 @@ export default function Home() {
       
        <div className="relative z-20 w-full px-8 pb-8 flex justify-between items-end">
           <div className="flex-1 flex justify-start items-end gap-2">
-            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-8 w-[100px] text-xs">
-              <Link href="#">
-                Avis
-                <Star className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
+            
             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-9 px-6 text-sm">
               <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
                 Adhésion
@@ -95,16 +92,20 @@ export default function Home() {
                 </Link>
                 <span className="bg-yellow-400 text-black px-2 py-1 rounded">Operation Bruxelles</span>
              </div>
-             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-8 w-[100px] text-xs">
-                <Link href="#">
-                    Installer
-                    <Download className="ml-2 h-4 w-4" />
-                </Link>
-             </Button>
+             
           </div>
        </div>
 
-       <footer className="relative z-20 w-full p-8 text-center text-white space-y-4">
+      <div className="relative z-20 w-full px-8 pb-4 flex justify-between items-center">
+        <Button variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80" style={{ width: '30px', height: '20px', padding: '0.5rem', fontSize: '0.6rem' }}>
+          Avis
+        </Button>
+        <Button variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80" style={{ width: '30px', height: '20px', padding: '0.5rem', fontSize: '0.6rem' }}>
+          Installer
+        </Button>
+      </div>
+
+       <footer className="relative z-20 w-full p-8 text-center text-white space-y-4 mb-[-20px]">
          <h2 className="text-2xl font-bold">Contacter</h2>
          <div className="flex justify-center gap-4 mt-2">
              <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60 h-8 px-3 text-xs">
