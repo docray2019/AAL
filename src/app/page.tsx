@@ -17,9 +17,9 @@ export default function Home() {
       />
       <div className="absolute top-0 left-0 w-full h-full bg-black/50 z-10" />
 
-      <header className="relative z-20 w-full p-4 flex justify-between items-center px-8">
-        <div className="flex flex-col items-center justify-center w-[85px] h-[85px]">
-          <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
+      <header className="relative z-20 w-full p-4">
+        <nav className="flex items-center justify-between">
+          <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center h-20 w-20">
             <Image
               src="/image/IAlogoAAL.png"
               alt="IA AAL Logo"
@@ -29,18 +29,18 @@ export default function Home() {
               className="object-contain opacity-75"
             />
           </Link>
-        </div>
-        <div className="flex flex-col items-center justify-center w-[85px] h-[85px] text-white text-xs text-center gap-1">
-          <div className="p-1 bg-white rounded-md">
-            <Image
-              src="https://api.qrserver.com/v1/create-qr-code/?size=75x75&data=https://studio--studio-3906559617-d4278.us-central1.hosted.app/"
-              alt="QR Code pour partager l'appli"
-              width={75}
-              height={75}
-            />
+          <div className="flex flex-col items-center justify-center text-white text-xs text-center gap-1 h-20 w-20">
+            <div className="p-1 bg-white rounded-md">
+              <Image
+                src="https://api.qrserver.com/v1/create-qr-code/?size=75x75&data=https://studio--studio-3906559617-d4278.us-central1.hosted.app/"
+                alt="QR Code pour partager l'appli"
+                width={50}
+                height={50}
+              />
+            </div>
+            <span className="text-xs">partager l'appli</span>
           </div>
-          <span>partager l'appli</span>
-        </div>
+        </nav>
       </header>
 
       <div className="relative z-20 flex flex-grow flex-col items-center justify-center text-center text-white">
