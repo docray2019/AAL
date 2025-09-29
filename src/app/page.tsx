@@ -8,7 +8,7 @@ export default function Home() {
   return (
     <div className="relative min-h-screen flex flex-col">
       <Image
-        src="/image/aalfondecran.png"
+        src="/image/aalfondecran3.png"
         alt="Fond d'écran AAL"
         fill
         className="absolute top-0 left-0 w-full h-full object-cover z-0"
@@ -18,30 +18,31 @@ export default function Home() {
       <div className="absolute top-0 left-0 w-full h-full bg-black/50 z-10" />
 
       <header className="relative z-20 w-full p-4">
-        <nav className="flex items-center justify-between">
-          <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center h-20 w-20">
-            <Image
-              src="/image/IAlogoAAL.png"
-              alt="IA AAL Logo"
-              width={42}
-              height={42}
-              priority
-              className="object-contain opacity-75"
-            />
-          </Link>
-          <div className="flex flex-col items-center justify-center text-white text-xs text-center gap-1 h-20 w-20">
-            <div className="p-1 bg-white rounded-md">
-              <Image
-                src="https://api.qrserver.com/v1/create-qr-code/?size=75x75&data=https://studio--studio-3906559617-d4278.us-central1.hosted.app/"
-                alt="QR Code pour partager l'appli"
-                width={50}
-                height={50}
-              />
-            </div>
-            <span className="text-xs">partager l'appli</span>
-          </div>
-        </nav>
-      </header>
+        
+  <nav className="flex items-start justify-between">
+    <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center h-20 w-20">
+      <Image
+        src="/image/IAlogoAAL.png"
+        alt="IA AAL Logo"
+        width={80}
+        height={80}
+        priority
+        className="object-contain opacity-75"
+      />
+    </Link>
+    <div className="flex flex-col items-center justify-start text-white text-xs text-center gap-1 h-20 w-20">
+      <div className="p-1 bg-white rounded-md">
+        <Image
+          src="https://api.qrserver.com/v1/create-qr-code/?size=75x75&data=https://studio--studio-3906559617-d4278.us-central1.hosted.app/"
+          alt="QR Code pour partager l'appli"
+          width={75}
+          height={75}
+        />
+      </div>
+      <span className="text-xs">partager l'appli</span>
+    </div>
+  </nav>
+</header>
 
       <div className="relative z-20 flex flex-grow flex-col items-center justify-center text-center text-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">

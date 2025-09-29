@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   description: 'Informational and membership app for the Syndicat AAL',
   icons: {
     icon: '/image/IAlogoAAL.png',
+    apple: '/image/IAlogoAAL.png',
   },
 };
 
