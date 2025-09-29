@@ -115,7 +115,7 @@ export default function Home() {
                </Link>
              </Button>
              <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60 h-8 px-3 text-xs">
-                <Link href="https://www.syndicat-aal.fr/content/11-elus-aal" target="_blank" rel="noopener noreferrer">
+                <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=ELUS%20AAL%20EN%20RÉGION" target="_blank" rel="noopener noreferrer">
                     Élus régionaux AAL
                     <Shield className="ml-2 h-4 w-4" />
                 </Link>
