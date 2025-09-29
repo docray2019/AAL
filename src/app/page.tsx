@@ -19,14 +19,16 @@ export default function Home() {
       <header className="relative z-20 w-full p-4 flex justify-between items-start pr-8">
         <div className="flex-shrink-0">
           <div className="flex flex-col items-start gap-2">
-            <Image
-              src="/image/IAlogoAAL.png"
-              alt="IA AAL Logo"
-              width={60}
-              height={75}
-              priority
-              className="h-auto w-auto object-contain opacity-75"
-            />
+            <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
+              <Image
+                src="/image/IAlogoAAL.png"
+                alt="IA AAL Logo"
+                width={60}
+                height={75}
+                priority
+                className="h-auto w-auto object-contain opacity-75"
+              />
+            </Link>
           </div>
         </div>
         <div className="flex flex-col items-center gap-1 text-white text-xs">
