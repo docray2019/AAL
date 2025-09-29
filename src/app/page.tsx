@@ -23,8 +23,8 @@ export default function Home() {
               <Image
                 src="/image/IAlogoAAL.png"
                 alt="IA AAL Logo"
-                width={60}
-                height={75}
+                width={30}
+                height={37.5}
                 priority
                 className="h-auto w-auto object-contain opacity-75"
               />
@@ -65,7 +65,7 @@ export default function Home() {
       
        <div className="relative z-20 w-full px-8 pb-8 flex justify-between items-end">
           <div className="flex-1 flex justify-start items-end gap-2">
-            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-8 px-4 text-xs">
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-8 w-[100px] text-xs">
               <Link href="#">
                 Avis
                 <Star className="ml-2 h-4 w-4" />
@@ -95,7 +95,7 @@ export default function Home() {
                 </Link>
                 <span className="bg-yellow-400 text-black px-2 py-1 rounded">Operation Bruxelles</span>
              </div>
-             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-8 px-4 text-xs">
+             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-8 w-[100px] text-xs">
                 <Link href="#">
                     Installer
                     <Download className="ml-2 h-4 w-4" />
