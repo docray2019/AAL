@@ -7,16 +7,13 @@ import Image from 'next/image';
 export default function Home() {
   return (
     <div className="relative min-h-screen flex flex-col">
-      <video
-        autoPlay
-        loop
-        muted
-        playsInline
+      <Image
+        src="/image/aalfondecran.png"
+        alt="Fond d'écran AAL"
+        fill
         className="absolute top-0 left-0 w-full h-full object-cover z-0"
-      >
-        <source src="https://www.syndicat-aal.fr/aal.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
+        priority
+      />
       <div className="absolute top-0 left-0 w-full h-full bg-black/50 z-10" />
 
       <header className="relative z-20 w-full p-4 flex justify-between items-start pr-8">
@@ -25,8 +22,8 @@ export default function Home() {
             <Image
               src="/image/IAlogoAAL.png"
               alt="IA AAL Logo"
-              width={25}
-              height={25}
+              width={60}
+              height={75}
               priority
               className="h-auto w-auto object-contain opacity-75"
             />
