@@ -1,7 +1,7 @@
 'use client';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { ArrowRight, User, Newspaper, MessageSquare, Shield } from 'lucide-react';
+import { ArrowRight, User, Newspaper, MessageSquare, Shield, Star, Download } from 'lucide-react';
 import Image from 'next/image';
 
 export default function Home() {
@@ -64,7 +64,13 @@ export default function Home() {
       </div>
       
        <div className="relative z-20 w-full px-8 pb-8 flex justify-between items-end">
-          <div className="flex-1 flex justify-start">
+          <div className="flex-1 flex justify-start items-end gap-2">
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-8 px-4 text-xs">
+              <Link href="#">
+                Avis
+                <Star className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-9 px-6 text-sm">
               <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
                 Adhésion
@@ -73,7 +79,7 @@ export default function Home() {
             </Button>
           </div>
           
-          <div className="flex-1 flex justify-end">
+          <div className="flex-1 flex justify-end items-end gap-2">
              <div className="flex flex-col items-center gap-1 text-xs origin-bottom-right transform scale-75">
                 <span className="bg-yellow-400 text-black px-2 py-1 rounded">Login : LEBLOC</span>
                 <span className="bg-yellow-400 text-black px-2 py-1 rounded">MDP : Brux@2026</span>
@@ -89,6 +95,12 @@ export default function Home() {
                 </Link>
                 <span className="bg-yellow-400 text-black px-2 py-1 rounded">Operation Bruxelles</span>
              </div>
+             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-8 px-4 text-xs">
+                <Link href="#">
+                    Installer
+                    <Download className="ml-2 h-4 w-4" />
+                </Link>
+             </Button>
           </div>
        </div>
 
