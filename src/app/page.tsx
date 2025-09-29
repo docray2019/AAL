@@ -45,14 +45,14 @@ export default function Home() {
       <div className="relative z-20 flex flex-grow flex-col items-center justify-center text-center text-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col items-center gap-4">
-            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80">
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-8 px-3 text-xs">
               <Link href="https://www.syndicat-aal.fr/actualite" target="_blank" rel="noopener noreferrer">
                 Actualités
-                <Newspaper className="ml-2 h-5 w-5" />
+                <Newspaper className="ml-2 h-4 w-4" />
               </Link>
             </Button>
             <div className="flex flex-col items-center gap-4">
-              <Button variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80" disabled>
+              <Button variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-8 px-3 text-xs" disabled>
                   Groupes de discussion
                   <MessageSquare className="ml-2 h-3 w-3" />
               </Button>
@@ -63,10 +63,10 @@ export default function Home() {
       
        <div className="relative z-20 w-full px-8 pb-8 flex justify-between items-end">
           <div className="flex-1 flex justify-start">
-            <Button asChild size="lg" variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80">
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-9 px-6 text-sm">
               <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
                 Adhésion
-                <ArrowRight className="ml-2 h-5 w-5" />
+                <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
             </Button>
           </div>
@@ -93,16 +93,16 @@ export default function Home() {
        <footer className="relative z-20 w-full p-8 text-center text-white space-y-4">
          <h2 className="text-2xl font-bold">Contacter</h2>
          <div className="flex justify-center gap-4 mt-2">
-             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60">
+             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60 h-8 px-3 text-xs">
                <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=PRESIDENT" target="_blank" rel="noopener noreferrer">
                  Bureau AAL
-                 <User className="ml-2 h-5 w-5" />
+                 <User className="ml-2 h-4 w-4" />
                </Link>
              </Button>
-             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60">
+             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60 h-8 px-3 text-xs">
                 <Link href="https://www.syndicat-aal.fr/content/11-elus-aal" target="_blank" rel="noopener noreferrer">
                     Élus régionaux AAL
-                    <Shield className="ml-2 h-5 w-5" />
+                    <Shield className="ml-2 h-4 w-4" />
                 </Link>
              </Button>
          </div>
