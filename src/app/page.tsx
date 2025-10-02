@@ -1,7 +1,7 @@
 'use client';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { ArrowRight, User, Newspaper, MessageSquare, Shield, Star, Download } from 'lucide-react';
+import { ArrowRight, User, Newspaper, MessageSquare, Shield, Star, Download, FileText } from 'lucide-react';
 import Image from 'next/image';
 
 export default function Home() {
@@ -19,7 +19,7 @@ export default function Home() {
 
       <header className="relative z-20 w-full p-4">
         
-  <nav className="flex items-start justify-between">
+  <nav className="flex items-center justify-between h-20">
     <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center h-20 w-20">
       <Image
         src="/image/IAlogoAAL.png"
@@ -51,6 +51,12 @@ export default function Home() {
               <Link href="https://www.syndicat-aal.fr/actualite" target="_blank" rel="noopener noreferrer">
                 Actualités
                 <Newspaper className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-8 px-3 text-xs">
+              <Link href="/rapport-hcaam">
+                Résumé: Rapport HCAAM
+                <FileText className="ml-2 h-4 w-4" />
               </Link>
             </Button>
             <div className="flex flex-col items-center gap-4">
