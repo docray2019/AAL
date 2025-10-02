@@ -1,7 +1,7 @@
 'use client';
 import { Button } from '@/components/ui/button';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { ArrowLeft } from 'lucide-react';
+import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
+import { ArrowLeft, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 
 export default function RapportHcaamPage() {
@@ -92,6 +92,14 @@ export default function RapportHcaamPage() {
               </div>
             ))}
           </CardContent>
+          <CardFooter className="flex justify-center pt-6">
+            <Button asChild>
+              <Link href="/solutions-hcaam">
+                Solutions envisagées par le HCAAM
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
+          </CardFooter>
         </Card>
       </div>
     </div>
