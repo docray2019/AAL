@@ -53,7 +53,7 @@ export default function Home() {
                 <Newspaper className="ml-2 h-4 w-4" />
               </Link>
             </Button>
-            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-8 px-3 text-xs">
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-8 px-3 text-xs animate-blink">
               <Link href="/rapport-hcaam">
                 Résumé: Rapport HCAAM
                 <FileText className="ml-2 h-4 w-4" />
