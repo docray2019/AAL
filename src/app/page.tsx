@@ -47,6 +47,12 @@ export default function Home() {
       <div className="relative z-20 flex flex-grow flex-col items-center justify-center text-center text-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col items-center gap-4">
+            <Button asChild variant="outline" className="bg-yellow-400 text-black hover:bg-yellow-300 mb-4">
+               <Link href="/operation-bruxelles">
+                 Opération Bruxelles
+                 <Landmark className="ml-2 h-4 w-4" />
+               </Link>
+             </Button>
             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-8 px-3 text-xs">
               <Link href="https://www.syndicat-aal.fr/actualite" target="_blank" rel="noopener noreferrer">
                 Actualités
@@ -81,12 +87,6 @@ export default function Home() {
           </div>
           
           <div className="flex-1 flex justify-end items-end gap-2">
-             <Button asChild variant="outline" className="bg-yellow-400 text-black hover:bg-yellow-300">
-               <Link href="/operation-bruxelles">
-                 Opération Bruxelles
-                 <Landmark className="ml-2 h-4 w-4" />
-               </Link>
-             </Button>
           </div>
        </div>
 
