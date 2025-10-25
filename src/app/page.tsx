@@ -19,8 +19,8 @@ export default function Home() {
 
       <header className="relative z-20 w-full p-4">
         
-  <nav className="flex items-center justify-between h-20">
-    <div className="flex flex-col items-center gap-2">
+  <nav className="flex items-center justify-between">
+    <div className="flex flex-col items-center">
       <Link href="https://www.syndicat-aal.fr/" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center h-16 w-16">
         <Image
           src="/image/IAlogoAAL.png"
@@ -31,12 +31,14 @@ export default function Home() {
           className="object-contain opacity-75"
         />
       </Link>
-      <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-7 px-3 text-xs">
-        <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
-          Adhésion
-          <ArrowRight className="ml-2 h-3 w-3" />
-        </Link>
-      </Button>
+      <div style={{ marginTop: '300px' }}>
+          <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-7 px-3 text-xs">
+            <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
+              Adhésion
+              <ArrowRight className="ml-2 h-3 w-3" />
+            </Link>
+          </Button>
+      </div>
     </div>
     <div className="flex flex-col items-center justify-start text-white text-xs text-center gap-1">
       <div className="p-1 bg-white rounded-md h-16 w-16 flex items-center justify-center">
