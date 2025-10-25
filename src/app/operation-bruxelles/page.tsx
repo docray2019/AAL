@@ -49,7 +49,7 @@ export default function OperationBruxellesPage() {
                         height={75}
                         />
                     </div>
-                    <span className="text-xs mt-1">Opération Bruxelles</span>
+                    <span className="text-xs mt-1">partager le lien</span>
                 </div>
                 <Button asChild variant="outline" className="bg-yellow-400 text-black hover:bg-yellow-300 mt-4">
                     <Link href="https://www.syndicat-aal.fr/actualite/151-operation-bruxelles-le-bloc-se-mobilise-pour-defendre-votre-retraite.html" target="_blank" rel="noopener noreferrer">
