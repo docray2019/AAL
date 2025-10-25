@@ -20,16 +20,24 @@ export default function Home() {
       <header className="relative z-20 w-full p-4">
         
   <nav className="flex items-center justify-between h-20">
-    <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center h-20 w-20">
-      <Image
-        src="/image/IAlogoAAL.png"
-        alt="IA AAL Logo"
-        width={80}
-        height={80}
-        priority
-        className="object-contain opacity-75"
-      />
-    </Link>
+    <div className="flex flex-col items-center gap-2">
+      <Link href="https://www.syndicat-aal.fr/" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center h-20 w-20">
+        <Image
+          src="/image/IAlogoAAL.png"
+          alt="IA AAL Logo"
+          width={80}
+          height={80}
+          priority
+          className="object-contain opacity-75"
+        />
+      </Link>
+      <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-9 px-4 text-sm">
+        <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
+          Adhésion
+          <ArrowRight className="ml-2 h-4 w-4" />
+        </Link>
+      </Button>
+    </div>
     <div className="flex flex-col items-center justify-start text-white text-xs text-center gap-1 h-20 w-20">
       <div className="p-1 bg-white rounded-md">
         <Image
@@ -78,12 +86,6 @@ export default function Home() {
        <div className="relative z-20 w-full px-8 pb-8 flex justify-between items-end">
           <div className="flex-1 flex justify-start items-end gap-2">
             
-            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-9 px-6 text-sm">
-              <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
-                Adhésion
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
           </div>
           
           <div className="flex-1 flex justify-end items-end gap-2">
