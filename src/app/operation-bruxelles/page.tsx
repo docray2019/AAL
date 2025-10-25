@@ -23,12 +23,18 @@ export default function OperationBruxellesPage() {
             Informations de connexion
           </CardDescription>
         </CardHeader>
-        <CardContent className="flex flex-col items-center gap-4">
-            <div className="text-center space-y-2">
-                <p className="bg-yellow-400 text-black px-3 py-1.5 rounded-md text-lg">Login : LEBLOC</p>
-                <p className="bg-yellow-400 text-black px-3 py-1.5 rounded-md text-lg">MDP : Brux@2026</p>
+        <CardContent className="flex flex-col items-center gap-6">
+            <div className="w-full space-y-4 text-center">
+              <div className="bg-yellow-400 text-black px-4 py-3 rounded-md text-lg">
+                <p className="text-sm font-medium mb-1">Login</p>
+                <p className="font-bold text-xl tracking-wider">LEBLOC</p>
+              </div>
+              <div className="bg-yellow-400 text-black px-4 py-3 rounded-md text-lg">
+                <p className="text-sm font-medium mb-1">Mot de passe</p>
+                <p className="font-bold text-xl tracking-wider">Brux@2026</p>
+              </div>
             </div>
-             <Link href="https://aal-syngof-ucdf-lebloc-kosmotg.com/login" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center gap-2">
+             <Link href="https://aal-syngof-ucdf-lebloc-kosmotg.com/login" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center gap-2 pt-4">
                 <div className="p-2 bg-white rounded-lg border">
                   <Image
                     src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://aal-syngof-ucdf-lebloc-kosmotg.com/login"
