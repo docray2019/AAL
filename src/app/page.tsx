@@ -1,7 +1,7 @@
 'use client';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { ArrowRight, User, Newspaper, MessageSquare, Shield, Star, Download, FileText } from 'lucide-react';
+import { ArrowRight, User, Newspaper, MessageSquare, Shield, Star, Download, FileText, Landmark } from 'lucide-react';
 import Image from 'next/image';
 
 export default function Home() {
@@ -81,22 +81,12 @@ export default function Home() {
           </div>
           
           <div className="flex-1 flex justify-end items-end gap-2">
-             <div className="flex flex-col items-center gap-1 text-xs origin-bottom-right transform scale-75">
-                <span className="bg-yellow-400 text-black px-2 py-1 rounded">Login : LEBLOC</span>
-                <span className="bg-yellow-400 text-black px-2 py-1 rounded">MDP : Brux@2026</span>
-                <Link href="https://aal-syngof-ucdf-lebloc-kosmotg.com/login" target="_blank" rel="noopener noreferrer">
-                  <div className="p-1 bg-white rounded-md mt-1">
-                      <Image
-                        src="https://api.qrserver.com/v1/create-qr-code/?size=50x50&data=https://aal-syngof-ucdf-lebloc-kosmotg.com/login"
-                        alt="QR Code pour connexion"
-                        width={50}
-                        height={50}
-                      />
-                  </div>
-                </Link>
-                <span className="bg-yellow-400 text-black px-2 py-1 rounded">Operation Bruxelles</span>
-             </div>
-             
+             <Button asChild variant="outline" className="bg-yellow-400 text-black hover:bg-yellow-300">
+               <Link href="/operation-bruxelles">
+                 Opération Bruxelles
+                 <Landmark className="ml-2 h-4 w-4" />
+               </Link>
+             </Button>
           </div>
        </div>
 
@@ -111,7 +101,7 @@ export default function Home() {
         </Button>
       </div>
 
-       <footer className="relative z-20 w-full p-8 text-center text-white space-y-4 mb-[-20px]">
+       <footer className="relative z-20 w-full p-8 text-center text-white space-y-4">
          <h2 className="text-2xl font-bold">Contacter</h2>
          <div className="flex justify-center gap-4 mt-2">
              <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60 h-8 px-3 text-xs">
