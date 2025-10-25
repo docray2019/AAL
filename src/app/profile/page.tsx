@@ -1,7 +1,7 @@
 'use client';
 import { useState, useEffect } from 'react';
 import { useUser, useFirestore, useAuth, useMemoFirebase } from '@/firebase';
-import { doc, getDoc, updateDoc } from 'firebase/firestore';
+import { doc, getDoc } from 'firebase/firestore';
 import { reauthenticateWithCredential, EmailAuthProvider, updatePassword, sendPasswordResetEmail } from 'firebase/auth';
 import { useRouter } from 'next/navigation';
 import { Button } from '@/components/ui/button';
@@ -324,7 +324,7 @@ export default function ProfilePage() {
                 <Input id="newPassword" type="password" value={newPassword} onChange={e => setNewPassword(e.target.value)} />
               </div>
                {error && <p className="text-red-500 text-sm">{error}</p>}
-               <Button variant="link" onClick={handlePasswordReset} className="p-0 h-auto text-sm">Mot de passe oublié ?</Button>
+               <Button variant="link" onClick={handlePasswordReset} className="p-0 h-auto text-sm" type="button">Mot de passe oublié ?</Button>
           </CardContent>
           <CardFooter>
               <Button className="w-full" type="submit">Changer le mot de passe</Button>
@@ -334,5 +334,3 @@ export default function ProfilePage() {
     </div>
   );
 }
-
-    
