@@ -43,7 +43,7 @@ export default function OperationBruxellesPage() {
                 <div className="flex flex-col items-center justify-start text-xs text-center gap-1">
                     <div className="p-1 bg-white rounded-md border">
                         <Image
-                        src="https://api.qrserver.com/v1/create-qr-code/?size=75x75&data=https://www.syndicat-aal.fr/actualite/151-operation-bruxelles-le-bloc-se-mobilise-pour-defendre-votre-retraite.html"
+                        src="https://api.qrserver.com/v1/create-qr-code/?size=75x75&data=https://aal-syngof-ucdf-lebloc-kosmotg.com/login"
                         alt="QR Code pour l'opération Bruxelles"
                         width={75}
                         height={75}
@@ -52,7 +52,7 @@ export default function OperationBruxellesPage() {
                     <span className="text-xs mt-1">partager le lien</span>
                 </div>
                 <Button asChild variant="outline" className="bg-yellow-400 text-black hover:bg-yellow-300 mt-4">
-                    <Link href="https://www.syndicat-aal.fr/actualite/151-operation-bruxelles-le-bloc-se-mobilise-pour-defendre-votre-retraite.html" target="_blank" rel="noopener noreferrer">
+                    <Link href="https://aal-syngof-ucdf-lebloc-kosmotg.com/login" target="_blank" rel="noopener noreferrer">
                         Aller à Bruxelles
                         <Landmark className="ml-2 h-4 w-4" />
                     </Link>
