@@ -48,7 +48,7 @@ export default function Home() {
 
       <header className="relative z-20 w-full p-4">
         
-  <nav className="flex items-center justify-between">
+  <nav className="flex items-start justify-between">
     <div className="flex flex-col items-center">
       <Link href="https://www.syndicat-aal.fr/" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center h-16 w-16">
         <Image
@@ -60,7 +60,7 @@ export default function Home() {
           className="object-contain opacity-75"
         />
       </Link>
-      <div style={{ marginTop: '50px' }}>
+      <div className="mt-4">
           <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-7 px-3 text-xs">
             <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
               Adhésion
@@ -69,15 +69,17 @@ export default function Home() {
           </Button>
       </div>
     </div>
-    <div className="flex items-center gap-4">
-        <Button asChild variant="ghost" size="icon" className="text-white hover:bg-white/20">
-            <Link href="/profile">
-                <User />
-            </Link>
-        </Button>
-        <button onClick={handleLogout} className="text-white">
-            <LogOut />
-        </button>
+    <div className="flex items-start gap-4">
+        <div className="flex flex-col items-center gap-2">
+            <Button asChild variant="ghost" size="icon" className="text-white hover:bg-white/20">
+                <Link href="/profile">
+                    <User />
+                </Link>
+            </Button>
+            <button onClick={handleLogout} className="text-white">
+                <LogOut size={20} />
+            </button>
+        </div>
 
         <div className="flex flex-col items-center justify-start text-white text-xs text-center gap-1">
           <div className="p-1 bg-white rounded-md h-16 w-16 flex items-center justify-center">
