@@ -38,17 +38,24 @@ export default function OperationBruxellesPage() {
                 <p className="font-bold text-xl tracking-wider">Brux@2026</p>
               </div>
             </div>
-             <Link href="https://aal-syngof-ucdf-lebloc-kosmotg.com/login" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center gap-2 pt-4">
-                <div className="p-2 bg-white rounded-lg border">
-                  <Image
-                    src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://aal-syngof-ucdf-lebloc-kosmotg.com/login"
-                    alt="QR Code pour connexion"
-                    width={150}
-                    height={150}
-                  />
-                </div>
-                <span className="text-sm text-gray-600">Scanner pour se connecter</span>
-             </Link>
+             <div className="flex flex-col items-center gap-4 pt-4">
+                <Link href="https://aal-syngof-ucdf-lebloc-kosmotg.com/login" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center gap-2">
+                    <div className="p-2 bg-white rounded-lg border">
+                      <Image
+                        src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://aal-syngof-ucdf-lebloc-kosmotg.com/login"
+                        alt="QR Code pour connexion"
+                        width={120}
+                        height={120}
+                      />
+                    </div>
+                    <span className="text-xs text-gray-600">Scanner pour se connecter</span>
+                </Link>
+                <Button asChild className="bg-yellow-400 text-black hover:bg-yellow-300">
+                    <Link href="https://aal-syngof-ucdf-lebloc-kosmotg.com/login" target="_blank" rel="noopener noreferrer">
+                        Aller à Bruxelles
+                    </Link>
+                </Button>
+            </div>
         </CardContent>
       </Card>
     </div>
