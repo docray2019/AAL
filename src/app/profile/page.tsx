@@ -58,17 +58,32 @@ export default function ProfilePage() {
 
   useEffect(() => {
     const fetchUserData = async () => {
-      if (user && firestore) {
-        const docSnap = await getDoc(userDocRef!);
-        if (docSnap.exists()) {
-          setFormData(docSnap.data() as any);
+        if (userDocRef) {
+            const docSnap = await getDoc(userDocRef);
+            if (docSnap.exists()) {
+              const data = docSnap.data();
+              // Ensure all fields have a default value to avoid uncontrolled components
+              setFormData({
+                firstName: data.firstName || '',
+                lastName: data.lastName || '',
+                birthDate: data.birthDate || '',
+                installationYear: data.installationYear || '',
+                practiceLocation: data.practiceLocation || '',
+                practiceSector: data.practiceSector || '',
+                healthcareNetwork: data.healthcareNetwork || '',
+                otherHealthcareNetwork: data.otherHealthcareNetwork || '',
+                onCallDuty: data.onCallDuty || false,
+                upatouDuty: data.upatouDuty || false,
+                reaDuty: data.reaDuty || false,
+                retirementAge: data.retirementAge || '',
+                aalMember: data.aalMember || false,
+                otherSyndicate: data.otherSyndicate || '',
+              });
+            }
         }
-      }
     };
-    if (user && firestore && userDocRef) {
-        fetchUserData();
-    }
-  }, [user, firestore, userDocRef]);
+    fetchUserData();
+  }, [userDocRef]);
   
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const { id, value, type, checked } = e.target;
@@ -95,11 +110,13 @@ export default function ProfilePage() {
   const handleUpdateProfile = async (e: React.FormEvent) => {
     e.preventDefault();
     setError(null);
-    if (!user || !firestore) return;
+    if (!user || !firestore || !userDocRef) return;
 
     try {
-      await updateDoc(userDocRef!, {
+      await updateDoc(userDocRef, {
         ...formData,
+        installationYear: Number(formData.installationYear) || 0,
+        retirementAge: Number(formData.retirementAge) || 0,
         otherHealthcareNetwork: formData.healthcareNetwork === 'Autre' ? formData.otherHealthcareNetwork : '',
       });
       toast({ title: 'Profil mis à jour', description: 'Vos informations ont été enregistrées.' });
@@ -119,7 +136,11 @@ export default function ProfilePage() {
     }
 
     try {
-      const credential = EmailAuthProvider.credential(user.email!, currentPassword);
+      if (!user.email) {
+        setError("Impossible de trouver l'email de l'utilisateur.");
+        return;
+      }
+      const credential = EmailAuthProvider.credential(user.email, currentPassword);
       await reauthenticateWithCredential(user, credential);
       await updatePassword(user, newPassword);
       toast({ title: 'Mot de passe modifié', description: 'Votre mot de passe a été mis à jour avec succès.' });
@@ -132,7 +153,7 @@ export default function ProfilePage() {
   };
   
   const handlePasswordReset = async () => {
-    if(!user?.email) return;
+    if(!auth || !user?.email) return;
     try {
       await sendPasswordResetEmail(auth, user.email);
       toast({
@@ -153,7 +174,7 @@ export default function ProfilePage() {
   }
 
   return (
-    <div className="flex items-center justify-center min-h-screen bg-gray-50 py-12">
+    <div className="flex items-center justify-center min-h-screen bg-gray-50 py-12 px-4">
        <div className="absolute top-4 left-4">
           <Button asChild variant="outline">
             <Link href="/">
@@ -279,11 +300,26 @@ export default function ProfilePage() {
         <CardHeader>
           <CardTitle>Changer le mot de passe</CardTitle>
         </CardHeader>
-        <CardContent>
-            <Button variant="link" onClick={handlePasswordReset} className="p-0 h-auto">Mot de passe oublié ?</Button>
-        </CardContent>
-
+        <form onSubmit={handlePasswordChange} className="p-6 pt-0">
+          <CardContent className="space-y-4">
+              <div className="space-y-2">
+                <Label htmlFor="currentPassword">Mot de passe actuel</Label>
+                <Input id="currentPassword" type="password" value={currentPassword} onChange={e => setCurrentPassword(e.target.value)} />
+              </div>
+              <div className="space-y-2">
+                <Label htmlFor="newPassword">Nouveau mot de passe</Label>
+                <Input id="newPassword" type="password" value={newPassword} onChange={e => setNewPassword(e.target.value)} />
+              </div>
+               {error && <p className="text-red-500 text-sm">{error}</p>}
+               <Button variant="link" onClick={handlePasswordReset} className="p-0 h-auto text-sm">Mot de passe oublié ?</Button>
+          </CardContent>
+          <CardFooter>
+              <Button className="w-full" type="submit">Changer le mot de passe</Button>
+          </CardFooter>
+        </form>
       </Card>
     </div>
   );
 }
+
+    
