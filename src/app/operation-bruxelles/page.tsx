@@ -60,6 +60,13 @@ export default function OperationBruxellesPage() {
             </div>
         </CardContent>
       </Card>
+       <div className="absolute bottom-4 right-4 sm:bottom-8 sm:right-8">
+        <Button asChild variant="outline">
+          <Link href="/">
+            Retour à l'accueil
+          </Link>
+        </Button>
+      </div>
     </div>
   );
 }
