@@ -1,8 +1,9 @@
 'use client';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, Landmark } from 'lucide-react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function OperationBruxellesPage() {
   return (
@@ -24,14 +25,38 @@ export default function OperationBruxellesPage() {
         </CardHeader>
         <CardContent className="flex flex-col items-center gap-6">
             <div className="w-full max-w-xs mx-auto space-y-4 text-center">
-              <p className="text-lg font-semibold">Identifiant</p>
-              <div className="bg-gray-100 text-black px-4 py-2 rounded-md border">
-                <p className="font-mono text-xl tracking-wider">LEBLOC</p>
+              <div>
+                <p className="text-lg font-semibold">Identifiant</p>
+                <div className="bg-gray-100 text-black px-4 py-2 rounded-md border mt-1">
+                  <p className="font-mono text-xl tracking-wider">LEBLOC</p>
+                </div>
               </div>
-               <p className="text-lg font-semibold pt-4">Mot de passe</p>
-              <div className="bg-gray-100 text-black px-4 py-2 rounded-md border">
-                <p className="font-mono text-xl tracking-wider">Brux@2026</p>
+               <div>
+                 <p className="text-lg font-semibold">Mot de passe</p>
+                <div className="bg-gray-100 text-black px-4 py-2 rounded-md border mt-1">
+                  <p className="font-mono text-xl tracking-wider">Brux@2026</p>
+                </div>
               </div>
+            </div>
+            
+            <div className="flex flex-col items-center gap-4 mt-8">
+                <div className="flex flex-col items-center justify-start text-xs text-center gap-1">
+                    <div className="p-1 bg-white rounded-md border">
+                        <Image
+                        src="https://api.qrserver.com/v1/create-qr-code/?size=75x75&data=https://www.syndicat-aal.fr/actualite/151-operation-bruxelles-le-bloc-se-mobilise-pour-defendre-votre-retraite.html"
+                        alt="QR Code pour l'opération Bruxelles"
+                        width={75}
+                        height={75}
+                        />
+                    </div>
+                    <span className="text-xs mt-1">Opération Bruxelles</span>
+                </div>
+                <Button asChild variant="outline" className="bg-yellow-400 text-black hover:bg-yellow-300 mt-4">
+                    <Link href="https://www.syndicat-aal.fr/actualite/151-operation-bruxelles-le-bloc-se-mobilise-pour-defendre-votre-retraite.html" target="_blank" rel="noopener noreferrer">
+                        Aller à Bruxelles
+                        <Landmark className="ml-2 h-4 w-4" />
+                    </Link>
+                </Button>
             </div>
         </CardContent>
       </Card>
