@@ -21,20 +21,20 @@ export default function Home() {
         
   <nav className="flex items-center justify-between h-20">
     <div className="flex flex-col items-center gap-2">
-      <Link href="https://www.syndicat-aal.fr/" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center h-20 w-20">
+      <Link href="https://www.syndicat-aal.fr/" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center h-16 w-16">
         <Image
           src="/image/IAlogoAAL.png"
           alt="IA AAL Logo"
-          width={80}
-          height={80}
+          width={64}
+          height={64}
           priority
           className="object-contain opacity-75"
         />
       </Link>
-      <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-9 px-4 text-sm">
+      <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-7 px-3 text-xs">
         <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
           Adhésion
-          <ArrowRight className="ml-2 h-4 w-4" />
+          <ArrowRight className="ml-2 h-3 w-3" />
         </Link>
       </Button>
     </div>
