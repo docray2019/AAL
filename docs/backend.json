@@ -1,7 +1,6 @@
 {
   "entities": {
     "UserAccount": {
-      "$schema": "http://json-schema.org/draft-07/schema#",
       "title": "UserAccount",
       "type": "object",
       "description": "Represents a user account within the Syndicat AAL Info application.",
@@ -21,7 +20,7 @@
         "birthDate": {
           "type": "string",
           "description": "The user's date of birth.",
-          "format": "date-time"
+          "format": "date"
         },
         "installationYear": {
           "type": "number",
@@ -33,7 +32,8 @@
         },
         "practiceSector": {
           "type": "string",
-          "description": "The user's practice sector (S1, S2 pur, S2 OPTAM)."
+          "description": "The user's practice sector (S1, S2 pur, S2 OPTAM).",
+          "enum": ["S1", "S2 pur", "S2 OPTAM"]
         },
         "onCallDuty": {
           "type": "boolean",
@@ -68,39 +68,21 @@
         "installationYear",
         "practiceLocation",
         "practiceSector",
-        "onCallDuty",
-        "upatouDuty",
-        "reaDuty",
-        "retirementAge",
-        "aalMember"
+        "retirementAge"
       ]
     }
   },
   "auth": {
     "providers": [
-      "password",
-      "anonymous"
+      "password"
     ]
   },
   "firestore": {
-    "structure": [
-      {
-        "path": "/users/{userId}",
-        "definition": {
-          "entityName": "UserAccount",
-          "schema": {
-            "$ref": "#/backend/entities/UserAccount"
-          },
-          "description": "Stores user account information.  Access is restricted to the user identified by {userId}. This path enforces path-based ownership.",
-          "params": [
-            {
-              "name": "userId",
-              "description": "The unique identifier for the user.  Corresponds to the Firebase Auth UID."
-            }
-          ]
-        }
-      }
-    ],
-    "reasoning": "The data structure prioritizes Authorization Independence and Structural Segregation. User profile information is stored under `/users/{userId}`. This structure uses path-based ownership, ensuring that only the authenticated user can access their own profile data. This approach avoids using `get()` calls in security rules, which promotes Authorization Independence. The structure supports QAPs by ensuring all data within a given path shares the same security requirements (e.g., only the authenticated user can read/write data under their own `/users/{userId}` path)."
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserAccount"
+      },
+      "description": "Stores user account information."
+    }
   }
 }

@@ -3,8 +3,28 @@ import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { ArrowRight, User, Newspaper, MessageSquare, Shield, Star, Download, FileText, Landmark } from 'lucide-react';
 import Image from 'next/image';
+import { useUser } from '@/firebase';
+import { useRouter } from 'next/navigation';
+import { useEffect } from 'react';
 
 export default function Home() {
+  const { user, isUserLoading } = useUser();
+  const router = useRouter();
+
+  useEffect(() => {
+    if (!isUserLoading && !user) {
+      router.push('/login');
+    }
+  }, [user, isUserLoading, router]);
+
+  if (isUserLoading || !user) {
+    return (
+      <div className="flex justify-center items-center min-h-screen">
+        <div className="animate-spin rounded-full h-32 w-32 border-t-2 border-b-2 border-primary"></div>
+      </div>
+    );
+  }
+
   return (
     <div className="relative min-h-screen flex flex-col">
       <Image
@@ -19,7 +39,7 @@ export default function Home() {
 
       <header className="relative z-20 w-full p-4">
         
-  <nav className="flex items-start justify-between">
+  <nav className="flex items-center justify-between">
     <div className="flex flex-col items-center">
       <Link href="https://www.syndicat-aal.fr/" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center h-16 w-16">
         <Image
