@@ -29,6 +29,8 @@ export default function ProfilePage() {
     installationYear: '' as number | '',
     practiceLocation: '',
     practiceSector: '',
+    healthcareNetwork: '',
+    otherHealthcareNetwork: '',
     onCallDuty: false,
     upatouDuty: false,
     reaDuty: false,
@@ -96,7 +98,10 @@ export default function ProfilePage() {
     if (!user || !firestore) return;
 
     try {
-      await updateDoc(userDocRef!, formData);
+      await updateDoc(userDocRef!, {
+        ...formData,
+        otherHealthcareNetwork: formData.healthcareNetwork === 'Autre' ? formData.otherHealthcareNetwork : '',
+      });
       toast({ title: 'Profil mis à jour', description: 'Vos informations ont été enregistrées.' });
       setIsEditing(false);
     } catch (err: any) {
@@ -180,7 +185,7 @@ export default function ProfilePage() {
               <Input id="birthDate" type="date" value={formData.birthDate} onChange={handleChange} disabled={!isEditing} />
             </div>
             <div className="grid grid-cols-2 gap-4">
-              <div className="space-y-2">
+               <div className="space-y-2">
                 <Label htmlFor="installationYear">Année d'installation</Label>
                 <Input id="installationYear" type="number" value={formData.installationYear} onChange={handleChange} disabled={!isEditing} />
               </div>
@@ -202,6 +207,26 @@ export default function ProfilePage() {
                     </SelectContent>
                 </Select>
             </div>
+            <div className="space-y-2">
+                <Label>Réseau de soins</Label>
+                <Select value={formData.healthcareNetwork} onValueChange={(value) => handleSelectChange('healthcareNetwork', value)} disabled={!isEditing}>
+                    <SelectTrigger>
+                        <SelectValue placeholder="Sélectionnez un réseau" />
+                    </SelectTrigger>
+                    <SelectContent>
+                        <SelectItem value="Ramsay">Ramsay</SelectItem>
+                        <SelectItem value="Elsan">Elsan</SelectItem>
+                        <SelectItem value="Vivalto">Vivalto</SelectItem>
+                        <SelectItem value="Autre">Autre</SelectItem>
+                    </SelectContent>
+                </Select>
+            </div>
+            {formData.healthcareNetwork === 'Autre' && (
+                <div className="space-y-2">
+                    <Label htmlFor="otherHealthcareNetwork">Autre réseau de soins</Label>
+                    <Input id="otherHealthcareNetwork" value={formData.otherHealthcareNetwork} onChange={handleChange} disabled={!isEditing} />
+                </div>
+            )}
             <div className="space-y-3">
               <div className="flex items-center justify-between">
                   <Label>Prise d'astreinte</Label>

@@ -35,6 +35,15 @@
           "description": "The user's practice sector (S1, S2 pur, S2 OPTAM).",
           "enum": ["S1", "S2 pur", "S2 OPTAM"]
         },
+        "healthcareNetwork": {
+            "type": "string",
+            "description": "The user's healthcare network.",
+            "enum": ["Ramsay", "Elsan", "Vivalto", "Autre"]
+        },
+        "otherHealthcareNetwork": {
+            "type": "string",
+            "description": "Name of other healthcare network if 'Autre' is selected."
+        },
         "onCallDuty": {
           "type": "boolean",
           "description": "Indicates whether the user participates in on-call duty (true/false)."

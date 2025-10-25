@@ -29,6 +29,8 @@ export default function SignupPage() {
   const [installationYear, setInstallationYear] = useState<number | ''>('');
   const [practiceLocation, setPracticeLocation] = useState('');
   const [practiceSector, setPracticeSector] = useState('');
+  const [healthcareNetwork, setHealthcareNetwork] = useState('');
+  const [otherHealthcareNetwork, setOtherHealthcareNetwork] = useState('');
   const [onCallDuty, setOnCallDuty] = useState(false);
   const [upatouDuty, setUpatouDuty] = useState(false);
   const [reaDuty, setReaDuty] = useState(false);
@@ -62,6 +64,8 @@ export default function SignupPage() {
         installationYear,
         practiceLocation,
         practiceSector,
+        healthcareNetwork,
+        otherHealthcareNetwork: healthcareNetwork === 'Autre' ? otherHealthcareNetwork : '',
         onCallDuty,
         upatouDuty,
         reaDuty,
@@ -120,7 +124,7 @@ export default function SignupPage() {
               <Input id="birthDate" type="date" required value={birthDate} onChange={(e) => setBirthDate(e.target.value)} />
             </div>
             <div className="grid grid-cols-2 gap-4">
-              <div className="space-y-2">
+               <div className="space-y-2">
                 <Label htmlFor="installationYear">Année d'installation</Label>
                 <Input id="installationYear" type="number" required value={installationYear} onChange={(e) => setInstallationYear(Number(e.target.value))} />
               </div>
@@ -142,6 +146,26 @@ export default function SignupPage() {
                     </SelectContent>
                 </Select>
             </div>
+            <div className="space-y-2">
+                <Label>Réseau de soins</Label>
+                <Select onValueChange={setHealthcareNetwork} value={healthcareNetwork}>
+                    <SelectTrigger>
+                        <SelectValue placeholder="Sélectionnez un réseau" />
+                    </SelectTrigger>
+                    <SelectContent>
+                        <SelectItem value="Ramsay">Ramsay</SelectItem>
+                        <SelectItem value="Elsan">Elsan</SelectItem>
+                        <SelectItem value="Vivalto">Vivalto</SelectItem>
+                        <SelectItem value="Autre">Autre</SelectItem>
+                    </SelectContent>
+                </Select>
+            </div>
+            {healthcareNetwork === 'Autre' && (
+                <div className="space-y-2">
+                    <Label htmlFor="otherHealthcareNetwork">Autre réseau de soins</Label>
+                    <Input id="otherHealthcareNetwork" value={otherHealthcareNetwork} onChange={(e) => setOtherHealthcareNetwork(e.target.value)} />
+                </div>
+            )}
 
             <div className="space-y-3">
               <div className="flex items-center justify-between">
