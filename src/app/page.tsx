@@ -31,7 +31,7 @@ export default function Home() {
           className="object-contain opacity-75"
         />
       </Link>
-      <div style={{ marginTop: '300px' }}>
+      <div style={{ marginTop: '100px' }}>
           <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-7 px-3 text-xs">
             <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
               Adhésion
