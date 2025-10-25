@@ -24,17 +24,17 @@ export default function OperationBruxellesPage() {
           </CardDescription>
         </CardHeader>
         <CardContent className="flex flex-col items-center gap-6">
-            <div className="w-full space-y-4 text-center">
-              <div className="bg-gray-200 text-black px-4 py-2 rounded-md text-lg">
+            <div className="w-full max-w-xs mx-auto space-y-4 text-center">
+              <div className="bg-gray-200 text-black px-4 py-2 rounded-md">
                 <p className="text-sm font-medium">Login</p>
               </div>
-               <div className="bg-yellow-400 text-black px-4 py-2 rounded-md text-lg">
+               <div className="bg-yellow-400 text-black px-4 py-2 rounded-md">
                 <p className="font-bold text-xl tracking-wider">LEBLOC</p>
               </div>
-               <div className="bg-gray-200 text-black px-4 py-2 rounded-md text-lg">
+               <div className="bg-gray-200 text-black px-4 py-2 rounded-md">
                 <p className="text-sm font-medium">Mot de passe</p>
               </div>
-              <div className="bg-yellow-400 text-black px-4 py-2 rounded-md text-lg">
+              <div className="bg-yellow-400 text-black px-4 py-2 rounded-md">
                 <p className="font-bold text-xl tracking-wider">Brux@2026</p>
               </div>
             </div>
