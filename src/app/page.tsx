@@ -19,7 +19,7 @@ export default function Home() {
 
       <header className="relative z-20 w-full p-4">
         
-  <nav className="flex items-center justify-between">
+  <nav className="flex items-start justify-between">
     <div className="flex flex-col items-center">
       <Link href="https://www.syndicat-aal.fr/" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center h-16 w-16">
         <Image
