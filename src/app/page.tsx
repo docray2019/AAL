@@ -38,16 +38,16 @@ export default function Home() {
         </Link>
       </Button>
     </div>
-    <div className="flex flex-col items-center justify-start text-white text-xs text-center gap-1 h-20 w-20">
-      <div className="p-1 bg-white rounded-md">
+    <div className="flex flex-col items-center justify-start text-white text-xs text-center gap-1">
+      <div className="p-1 bg-white rounded-md h-16 w-16 flex items-center justify-center">
         <Image
-          src="https://api.qrserver.com/v1/create-qr-code/?size=75x75&data=https://studio--studio-3906559617-d4278.us-central1.hosted.app/"
+          src="https://api.qrserver.com/v1/create-qr-code/?size=64x64&data=https://studio--studio-3906559617-d4278.us-central1.hosted.app/"
           alt="QR Code pour partager l'appli"
-          width={75}
-          height={75}
+          width={64}
+          height={64}
         />
       </div>
-      <span className="text-xs">partager l'appli</span>
+      <span className="text-xs mt-1">partager l'appli</span>
     </div>
   </nav>
 </header>
