@@ -14,6 +14,7 @@ import { Switch } from '@/components/ui/switch';
 import { useToast } from '@/hooks/use-toast';
 import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
+import { updateDocumentNonBlocking } from '@/firebase/non-blocking-updates';
 
 export default function ProfilePage() {
   const { user, isUserLoading } = useUser();
@@ -59,31 +60,35 @@ export default function ProfilePage() {
   useEffect(() => {
     const fetchUserData = async () => {
         if (userDocRef) {
-            const docSnap = await getDoc(userDocRef);
-            if (docSnap.exists()) {
-              const data = docSnap.data();
-              // Ensure all fields have a default value to avoid uncontrolled components
-              setFormData({
-                firstName: data.firstName || '',
-                lastName: data.lastName || '',
-                birthDate: data.birthDate || '',
-                installationYear: data.installationYear || '',
-                practiceLocation: data.practiceLocation || '',
-                practiceSector: data.practiceSector || '',
-                healthcareNetwork: data.healthcareNetwork || '',
-                otherHealthcareNetwork: data.otherHealthcareNetwork || '',
-                onCallDuty: data.onCallDuty || false,
-                upatouDuty: data.upatouDuty || false,
-                reaDuty: data.reaDuty || false,
-                retirementAge: data.retirementAge || '',
-                aalMember: data.aalMember || false,
-                otherSyndicate: data.otherSyndicate || '',
-              });
+            try {
+              const docSnap = await getDoc(userDocRef);
+              if (docSnap.exists()) {
+                const data = docSnap.data();
+                setFormData({
+                  firstName: data.firstName || '',
+                  lastName: data.lastName || '',
+                  birthDate: data.birthDate || '',
+                  installationYear: data.installationYear || '',
+                  practiceLocation: data.practiceLocation || '',
+                  practiceSector: data.practiceSector || '',
+                  healthcareNetwork: data.healthcareNetwork || '',
+                  otherHealthcareNetwork: data.otherHealthcareNetwork || '',
+                  onCallDuty: data.onCallDuty || false,
+                  upatouDuty: data.upatouDuty || false,
+                  reaDuty: data.reaDuty || false,
+                  retirementAge: data.retirementAge || '',
+                  aalMember: data.aalMember || false,
+                  otherSyndicate: data.otherSyndicate || '',
+                });
+              }
+            } catch (e: any) {
+               setError(e.message);
+               toast({ variant: 'destructive', title: 'Erreur', description: e.message });
             }
         }
     };
     fetchUserData();
-  }, [userDocRef]);
+  }, [userDocRef, toast]);
   
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const { id, value, type, checked } = e.target;
@@ -112,19 +117,16 @@ export default function ProfilePage() {
     setError(null);
     if (!user || !firestore || !userDocRef) return;
 
-    try {
-      await updateDoc(userDocRef, {
-        ...formData,
-        installationYear: Number(formData.installationYear) || 0,
-        retirementAge: Number(formData.retirementAge) || 0,
-        otherHealthcareNetwork: formData.healthcareNetwork === 'Autre' ? formData.otherHealthcareNetwork : '',
-      });
-      toast({ title: 'Profil mis à jour', description: 'Vos informations ont été enregistrées.' });
-      setIsEditing(false);
-    } catch (err: any) {
-      setError(err.message);
-      toast({ variant: 'destructive', title: 'Erreur', description: err.message });
-    }
+    const dataToUpdate = {
+      ...formData,
+      installationYear: Number(formData.installationYear) || 0,
+      retirementAge: Number(formData.retirementAge) || 0,
+      otherHealthcareNetwork: formData.healthcareNetwork === 'Autre' ? formData.otherHealthcareNetwork : '',
+    };
+    
+    updateDocumentNonBlocking(userDocRef, dataToUpdate);
+    toast({ title: 'Profil mis à jour', description: 'Vos informations ont été enregistrées.' });
+    setIsEditing(false);
   };
 
   const handlePasswordChange = async (e: React.FormEvent) => {
@@ -141,14 +143,25 @@ export default function ProfilePage() {
         return;
       }
       const credential = EmailAuthProvider.credential(user.email, currentPassword);
+      // Re-authenticate before changing the password
       await reauthenticateWithCredential(user, credential);
+      // If re-authentication is successful, update the password
       await updatePassword(user, newPassword);
+      
       toast({ title: 'Mot de passe modifié', description: 'Votre mot de passe a été mis à jour avec succès.' });
       setCurrentPassword('');
       setNewPassword('');
     } catch (err: any) {
-      setError(err.message);
-      toast({ variant: 'destructive', title: 'Erreur de mot de passe', description: err.message });
+      let errorMessage = "Une erreur est survenue.";
+      if (err.code === 'auth/wrong-password') {
+        errorMessage = "Le mot de passe actuel est incorrect.";
+      } else if (err.code === 'auth/weak-password') {
+        errorMessage = "Le nouveau mot de passe est trop faible. Il doit contenir au moins 6 caractères.";
+      } else {
+        errorMessage = err.message;
+      }
+      setError(errorMessage);
+      toast({ variant: 'destructive', title: 'Erreur de mot de passe', description: errorMessage });
     }
   };
   
