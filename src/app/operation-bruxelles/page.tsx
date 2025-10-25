@@ -6,6 +6,9 @@ import Link from 'next/link';
 import Image from 'next/image';
 
 export default function OperationBruxellesPage() {
+  const bruxellesLink = "https://aal-syngof-ucdf-lebloc-kosmotg.com/login";
+  const qrCodeUrl = `https://api.qrserver.com/v1/create-qr-code/?size=75x75&data=${encodeURIComponent(bruxellesLink)}`;
+
   return (
     <div className="bg-gray-50 min-h-screen flex items-center justify-center p-4">
       <div className="absolute top-4 left-4 sm:top-8 sm:left-8">
@@ -41,18 +44,20 @@ export default function OperationBruxellesPage() {
             
             <div className="flex flex-col items-center gap-4 mt-8">
                 <div className="flex flex-col items-center justify-start text-xs text-center gap-1">
-                    <div className="p-1 bg-white rounded-md border">
-                        <Image
-                        src="https://api.qrserver.com/v1/create-qr-code/?size=75x75&data=https://aal-syngof-ucdf-lebloc-kosmotg.com/login"
-                        alt="QR Code pour l'opération Bruxelles"
-                        width={75}
-                        height={75}
-                        />
-                    </div>
+                    <Link href={bruxellesLink} target="_blank" rel="noopener noreferrer">
+                      <div className="p-1 bg-white rounded-md border">
+                          <Image
+                          src={qrCodeUrl}
+                          alt="QR Code pour l'opération Bruxelles"
+                          width={75}
+                          height={75}
+                          />
+                      </div>
+                    </Link>
                     <span className="text-xs mt-1">partager le lien</span>
                 </div>
                 <Button asChild variant="outline" className="bg-yellow-400 text-black hover:bg-yellow-300 mt-4">
-                    <Link href="https://aal-syngof-ucdf-lebloc-kosmotg.com/login" target="_blank" rel="noopener noreferrer">
+                    <Link href={bruxellesLink} target="_blank" rel="noopener noreferrer">
                         Aller à Bruxelles
                         <Landmark className="ml-2 h-4 w-4" />
                     </Link>
