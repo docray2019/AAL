@@ -1,14 +1,16 @@
 'use client';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { ArrowRight, User, Newspaper, MessageSquare, Shield, Star, Download, FileText, Landmark } from 'lucide-react';
+import { ArrowRight, User, Newspaper, MessageSquare, Shield, Star, Download, FileText, Landmark, LogOut } from 'lucide-react';
 import Image from 'next/image';
-import { useUser } from '@/firebase';
+import { useUser, useAuth } from '@/firebase';
 import { useRouter } from 'next/navigation';
 import { useEffect } from 'react';
+import { signOut } from 'firebase/auth';
 
 export default function Home() {
   const { user, isUserLoading } = useUser();
+  const auth = useAuth();
   const router = useRouter();
 
   useEffect(() => {
@@ -16,6 +18,13 @@ export default function Home() {
       router.push('/login');
     }
   }, [user, isUserLoading, router]);
+
+  const handleLogout = async () => {
+    if (auth) {
+      await signOut(auth);
+      router.push('/login');
+    }
+  };
 
   if (isUserLoading || !user) {
     return (
@@ -60,16 +69,27 @@ export default function Home() {
           </Button>
       </div>
     </div>
-    <div className="flex flex-col items-center justify-start text-white text-xs text-center gap-1">
-      <div className="p-1 bg-white rounded-md h-16 w-16 flex items-center justify-center">
-        <Image
-          src="https://api.qrserver.com/v1/create-qr-code/?size=64x64&data=https://studio--studio-3906559617-d4278.us-central1.hosted.app/"
-          alt="QR Code pour partager l'appli"
-          width={64}
-          height={64}
-        />
-      </div>
-      <span className="text-xs mt-1">partager l'appli</span>
+    <div className="flex items-center gap-4">
+        <Button asChild variant="ghost" size="icon" className="text-white hover:bg-white/20">
+            <Link href="/profile">
+                <User />
+            </Link>
+        </Button>
+        <button onClick={handleLogout} className="text-white">
+            <LogOut />
+        </button>
+
+        <div className="flex flex-col items-center justify-start text-white text-xs text-center gap-1">
+          <div className="p-1 bg-white rounded-md h-16 w-16 flex items-center justify-center">
+            <Image
+              src="https://api.qrserver.com/v1/create-qr-code/?size=64x64&data=https://studio--studio-3906559617-d4278.us-central1.hosted.app/"
+              alt="QR Code pour partager l'appli"
+              width={64}
+              height={64}
+            />
+          </div>
+          <span className="text-xs mt-1">partager l'appli</span>
+        </div>
     </div>
   </nav>
 </header>
