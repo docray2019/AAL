@@ -184,7 +184,7 @@ export default function ProfilePage() {
               <Label htmlFor="birthDate">Date de naissance</Label>
               <Input id="birthDate" type="date" value={formData.birthDate} onChange={handleChange} disabled={!isEditing} />
             </div>
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid sm:grid-cols-2 gap-4">
                <div className="space-y-2">
                 <Label htmlFor="installationYear">Année d'installation</Label>
                 <Input id="installationYear" type="number" value={formData.installationYear} onChange={handleChange} disabled={!isEditing} />

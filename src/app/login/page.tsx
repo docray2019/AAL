@@ -7,6 +7,7 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function LoginPage() {
   const auth = useAuth();
@@ -28,7 +29,17 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="flex items-center justify-center min-h-screen bg-gray-50">
+    <div className="flex flex-col items-center justify-center min-h-screen bg-gray-50">
+      <div className="mb-8">
+        <Image
+          src="/image/IAlogoAAL.png"
+          alt="IA AAL Logo"
+          width={80}
+          height={80}
+          priority
+          className="object-contain"
+        />
+      </div>
       <Card className="w-full max-w-md">
         <CardHeader>
           <CardTitle>Connexion</CardTitle>

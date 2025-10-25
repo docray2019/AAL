@@ -13,6 +13,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Switch } from '@/components/ui/switch';
 import Link from 'next/link';
 import { Eye, EyeOff } from 'lucide-react';
+import Image from 'next/image';
 
 export default function SignupPage() {
   const auth = useAuth();
@@ -83,7 +84,17 @@ export default function SignupPage() {
   };
 
   return (
-    <div className="flex items-center justify-center min-h-screen bg-gray-50 py-12">
+    <div className="flex flex-col items-center justify-center min-h-screen bg-gray-50 py-12">
+      <div className="mb-8">
+        <Image
+          src="/image/IAlogoAAL.png"
+          alt="IA AAL Logo"
+          width={80}
+          height={80}
+          priority
+          className="object-contain"
+        />
+      </div>
       <Card className="w-full max-w-lg">
         <CardHeader>
           <CardTitle>Inscription</CardTitle>
@@ -123,7 +134,7 @@ export default function SignupPage() {
               <Label htmlFor="birthDate">Date de naissance</Label>
               <Input id="birthDate" type="date" required value={birthDate} onChange={(e) => setBirthDate(e.target.value)} />
             </div>
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid sm:grid-cols-2 gap-4">
                <div className="space-y-2">
                 <Label htmlFor="installationYear">Année d'installation</Label>
                 <Input id="installationYear" type="number" required value={installationYear} onChange={(e) => setInstallationYear(Number(e.target.value))} />
