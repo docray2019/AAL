@@ -84,7 +84,7 @@ export default function SignupPage() {
   };
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen bg-gray-50 py-12">
+    <div className="flex flex-col items-center justify-center min-h-screen bg-gray-50 py-12 px-4">
       <div className="mb-8">
         <Image
           src="/image/IAlogoAAL.png"
@@ -98,11 +98,15 @@ export default function SignupPage() {
       <Card className="w-full max-w-lg">
         <CardHeader>
           <CardTitle>Inscription</CardTitle>
-          <CardDescription>Créez votre compte pour accéder à l'application.</CardDescription>
+          <CardDescription>Créez votre compte pour accéder à l'application AAL Info.</CardDescription>
         </CardHeader>
         <form onSubmit={handleSignup}>
           <CardContent className="space-y-4">
-            <div className="grid grid-cols-2 gap-4">
+            <div className="bg-yellow-100 border-l-4 border-yellow-500 text-yellow-700 p-3 rounded-md" role="alert">
+              <p className="font-bold">Information</p>
+              <p className="text-sm">Le compte pour cette application est différent de celui du site web du syndicat AAL.</p>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div className="space-y-2">
                 <Label htmlFor="firstName">Prénom</Label>
                 <Input id="firstName" required value={firstName} onChange={(e) => setFirstName(e.target.value)} />
@@ -116,25 +120,27 @@ export default function SignupPage() {
               <Label htmlFor="email">Email</Label>
               <Input id="email" type="email" required value={email} onChange={(e) => setEmail(e.target.value)} />
             </div>
-            <div className="space-y-2 relative">
-              <Label htmlFor="password">Mot de passe</Label>
-              <Input id="password" type={showPassword ? 'text' : 'password'} required value={password} onChange={(e) => setPassword(e.target.value)} />
-              <button type="button" onClick={() => setShowPassword(!showPassword)} className="absolute right-3 top-9 text-gray-500">
-                {showPassword ? <EyeOff size={20} /> : <Eye size={20} />}
-              </button>
-            </div>
-             <div className="space-y-2 relative">
-              <Label htmlFor="confirmPassword">Confirmez le mot de passe</Label>
-              <Input id="confirmPassword" type={showPassword ? 'text' : 'password'} required value={confirmPassword} onChange={(e) => setConfirmPassword(e.target.value)} />
-               <button type="button" onClick={() => setShowPassword(!showPassword)} className="absolute right-3 top-9 text-gray-500">
-                {showPassword ? <EyeOff size={20} /> : <Eye size={20} />}
-              </button>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="space-y-2 relative">
+                  <Label htmlFor="password">Mot de passe</Label>
+                  <Input id="password" type={showPassword ? 'text' : 'password'} required value={password} onChange={(e) => setPassword(e.target.value)} />
+                  <button type="button" onClick={() => setShowPassword(!showPassword)} className="absolute right-3 top-8 text-gray-500">
+                    {showPassword ? <EyeOff size={20} /> : <Eye size={20} />}
+                  </button>
+                </div>
+                 <div className="space-y-2 relative">
+                  <Label htmlFor="confirmPassword">Confirmez le mot de passe</Label>
+                  <Input id="confirmPassword" type={showPassword ? 'text' : 'password'} required value={confirmPassword} onChange={(e) => setConfirmPassword(e.target.value)} />
+                   <button type="button" onClick={() => setShowPassword(!showPassword)} className="absolute right-3 top-8 text-gray-500">
+                    {showPassword ? <EyeOff size={20} /> : <Eye size={20} />}
+                  </button>
+                </div>
             </div>
             <div className="space-y-2">
               <Label htmlFor="birthDate">Date de naissance</Label>
               <Input id="birthDate" type="date" required value={birthDate} onChange={(e) => setBirthDate(e.target.value)} />
             </div>
-            <div className="grid sm:grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                <div className="space-y-2">
                 <Label htmlFor="installationYear">Année d'installation</Label>
                 <Input id="installationYear" type="number" required value={installationYear} onChange={(e) => setInstallationYear(Number(e.target.value))} />
@@ -178,18 +184,19 @@ export default function SignupPage() {
                 </div>
             )}
 
-            <div className="space-y-3">
-              <div className="flex items-center justify-between">
-                  <Label>Prise d'astreinte</Label>
-                  <Switch checked={onCallDuty} onCheckedChange={setOnCallDuty} />
+            <div className="space-y-3 pt-2">
+              <Label>Gardes et astreintes</Label>
+              <div className="flex items-center justify-between rounded-md border p-3">
+                  <Label htmlFor="onCallDuty">Prise d'astreinte</Label>
+                  <Switch id="onCallDuty" checked={onCallDuty} onCheckedChange={setOnCallDuty} />
               </div>
-              <div className="flex items-center justify-between">
-                  <Label>Prise de garde (UPATOU)</Label>
-                  <Switch checked={upatouDuty} onCheckedChange={setUpatouDuty} />
+              <div className="flex items-center justify-between rounded-md border p-3">
+                  <Label htmlFor="upatouDuty">Prise de garde (UPATOU)</Label>
+                  <Switch id="upatouDuty" checked={upatouDuty} onCheckedChange={setUpatouDuty} />
               </div>
-              <div className="flex items-center justify-between">
-                  <Label>Garde de Réa</Label>
-                  <Switch checked={reaDuty} onCheckedChange={setReaDuty} />
+              <div className="flex items-center justify-between rounded-md border p-3">
+                  <Label htmlFor="reaDuty">Garde de Réa</Label>
+                  <Switch id="reaDuty" checked={reaDuty} onCheckedChange={setReaDuty} />
               </div>
             </div>
 
@@ -198,9 +205,9 @@ export default function SignupPage() {
               <Input id="retirementAge" type="number" required value={retirementAge} onChange={(e) => setRetirementAge(Number(e.target.value))} />
             </div>
 
-            <div className="space-y-2">
+            <div className="space-y-2 pt-2">
               <Label>Adhérent au syndicat AAL</Label>
-                <RadioGroup onValueChange={(value) => setAalMember(value === 'true')} className="flex gap-4">
+                <RadioGroup onValueChange={(value) => setAalMember(value === 'true')} className="flex gap-4 pt-2">
                     <div className="flex items-center space-x-2">
                         <RadioGroupItem value="true" id="aal-yes" />
                         <Label htmlFor="aal-yes">Oui</Label>
@@ -214,7 +221,7 @@ export default function SignupPage() {
             
             {!aalMember && (
                 <div className="space-y-2">
-                    <Label htmlFor="otherSyndicate">Autre Syndicat</Label>
+                    <Label htmlFor="otherSyndicate">Si non, autre Syndicat</Label>
                     <Input id="otherSyndicate" value={otherSyndicate} onChange={(e) => setOtherSyndicate(e.target.value)} />
                 </div>
             )}

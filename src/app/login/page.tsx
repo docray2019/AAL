@@ -19,6 +19,10 @@ export default function LoginPage() {
   const handleLogin = async (e: React.FormEvent) => {
     e.preventDefault();
     setError(null);
+    if (!auth) {
+       setError("Le service d'authentification n'est pas prêt.");
+       return;
+    }
     try {
       initiateEmailSignIn(auth, email, password);
       // The onAuthStateChanged listener in FirebaseProvider will handle the redirect
@@ -29,7 +33,7 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen bg-gray-50">
+    <div className="flex flex-col items-center justify-center min-h-screen bg-gray-50 p-4">
       <div className="mb-8">
         <Image
           src="/image/IAlogoAAL.png"
@@ -43,10 +47,14 @@ export default function LoginPage() {
       <Card className="w-full max-w-md">
         <CardHeader>
           <CardTitle>Connexion</CardTitle>
-          <CardDescription>Connectez-vous à votre compte</CardDescription>
+          <CardDescription>Connectez-vous à votre compte AAL Info.</CardDescription>
         </CardHeader>
         <form onSubmit={handleLogin}>
           <CardContent className="space-y-4">
+            <div className="bg-yellow-100 border-l-4 border-yellow-500 text-yellow-700 p-3 rounded-md" role="alert">
+              <p className="font-bold">Information</p>
+              <p className="text-sm">Le compte pour cette application est différent de celui du site web du syndicat AAL.</p>
+            </div>
             <div className="space-y-2">
               <Label htmlFor="email">Email</Label>
               <Input
