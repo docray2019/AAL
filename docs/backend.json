@@ -1,0 +1,106 @@
+{
+  "entities": {
+    "UserAccount": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "UserAccount",
+      "type": "object",
+      "description": "Represents a user account within the Syndicat AAL Info application.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the user account."
+        },
+        "firstName": {
+          "type": "string",
+          "description": "The user's first name."
+        },
+        "lastName": {
+          "type": "string",
+          "description": "The user's last name."
+        },
+        "birthDate": {
+          "type": "string",
+          "description": "The user's date of birth.",
+          "format": "date-time"
+        },
+        "installationYear": {
+          "type": "number",
+          "description": "The year the user was installed."
+        },
+        "practiceLocation": {
+          "type": "string",
+          "description": "The location where the user practices."
+        },
+        "practiceSector": {
+          "type": "string",
+          "description": "The user's practice sector (S1, S2 pur, S2 OPTAM)."
+        },
+        "onCallDuty": {
+          "type": "boolean",
+          "description": "Indicates whether the user participates in on-call duty (true/false)."
+        },
+        "upatouDuty": {
+          "type": "boolean",
+          "description": "Indicates whether the user participates in UPATOU duty (true/false)."
+        },
+        "reaDuty": {
+          "type": "boolean",
+          "description": "Indicates whether the user participates in Réa duty (true/false)."
+        },
+        "retirementAge": {
+          "type": "number",
+          "description": "The user's planned retirement age."
+        },
+        "aalMember": {
+          "type": "boolean",
+          "description": "Indicates whether the user is a member of Syndicat AAL (true/false)."
+        },
+        "otherSyndicate": {
+          "type": "string",
+          "description": "Name of other syndicate the user belongs to, if any."
+        }
+      },
+      "required": [
+        "id",
+        "firstName",
+        "lastName",
+        "birthDate",
+        "installationYear",
+        "practiceLocation",
+        "practiceSector",
+        "onCallDuty",
+        "upatouDuty",
+        "reaDuty",
+        "retirementAge",
+        "aalMember"
+      ]
+    }
+  },
+  "auth": {
+    "providers": [
+      "password",
+      "anonymous"
+    ]
+  },
+  "firestore": {
+    "structure": [
+      {
+        "path": "/users/{userId}",
+        "definition": {
+          "entityName": "UserAccount",
+          "schema": {
+            "$ref": "#/backend/entities/UserAccount"
+          },
+          "description": "Stores user account information.  Access is restricted to the user identified by {userId}. This path enforces path-based ownership.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "The unique identifier for the user.  Corresponds to the Firebase Auth UID."
+            }
+          ]
+        }
+      }
+    ],
+    "reasoning": "The data structure prioritizes Authorization Independence and Structural Segregation. User profile information is stored under `/users/{userId}`. This structure uses path-based ownership, ensuring that only the authenticated user can access their own profile data. This approach avoids using `get()` calls in security rules, which promotes Authorization Independence. The structure supports QAPs by ensuring all data within a given path shares the same security requirements (e.g., only the authenticated user can read/write data under their own `/users/{userId}` path)."
+  }
+}
