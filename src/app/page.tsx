@@ -153,16 +153,10 @@ export default function Home() {
          <h2 className="text-2xl font-bold">Contacter</h2>
          <div className="flex justify-center gap-4 mt-2">
              <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60 h-8 px-3 text-xs">
-               <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=PRESIDENT" target="_blank" rel="noopener noreferrer">
-                 Bureau AAL
+               <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal" target="_blank" rel="noopener noreferrer">
+                 Contact avec AAL
                  <User className="ml-2 h-4 w-4" />
                </Link>
-             </Button>
-             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60 h-8 px-3 text-xs">
-                <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=ELUS%20AAL%20EN%20RÉGION" target="_blank" rel="noopener noreferrer">
-                    Élus régionaux AAL
-                    <Shield className="ml-2 h-4 w-4" />
-                </Link>
              </Button>
          </div>
       </footer>
