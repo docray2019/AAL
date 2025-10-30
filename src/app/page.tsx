@@ -118,9 +118,11 @@ export default function Home() {
               </Link>
             </Button>
             <div className="flex flex-col items-center gap-4">
-              <Button variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-8 px-3 text-xs" disabled>
-                  Groupes de discussion
+               <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-8 px-3 text-xs">
+                <Link href="https://chat.whatsapp.com/DJrKO6K461H2OzPF4QK8Gh?mode=wwt" target="_blank" rel="noopener noreferrer">
+                  Groupe WhatsApp
                   <MessageSquare className="ml-2 h-3 w-3" />
+                </Link>
               </Button>
             </div>
           </div>
