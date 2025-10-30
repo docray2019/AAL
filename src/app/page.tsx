@@ -1,7 +1,7 @@
 'use client';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { ArrowRight, User, Newspaper, MessageSquare, Shield, Star, Download, FileText, Landmark, LogOut } from 'lucide-react';
+import { ArrowRight, User, Newspaper, MessageSquare, Shield, Star, Download, FileText, Landmark, LogOut, Users, MapPin } from 'lucide-react';
 import Image from 'next/image';
 import { useUser, useAuth } from '@/firebase';
 import { useRouter } from 'next/navigation';
@@ -151,11 +151,23 @@ export default function Home() {
 
        <footer className="relative z-20 w-full p-8 text-center text-white space-y-4">
          <h2 className="text-2xl font-bold">Contacter</h2>
-         <div className="flex justify-center gap-4 mt-2">
+         <div className="flex flex-wrap justify-center gap-4 mt-2">
              <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60 h-8 px-3 text-xs">
-               <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal" target="_blank" rel="noopener noreferrer">
+               <Link href="https://www.syndicat-aal.fr/contact-us" target="_blank" rel="noopener noreferrer">
                  Contact avec AAL
                  <User className="ml-2 h-4 w-4" />
+               </Link>
+             </Button>
+             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60 h-8 px-3 text-xs">
+               <Link href="https://www.syndicat-aal.fr/content/11-le-conseil-d-administration" target="_blank" rel="noopener noreferrer">
+                 Conseil d'Administration
+                 <Users className="ml-2 h-4 w-4" />
+               </Link>
+             </Button>
+             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60 h-8 px-3 text-xs">
+               <Link href="https://www.syndicat-aal.fr/content/10-vos-elus-regionaux" target="_blank" rel="noopener noreferrer">
+                 Élus Régionaux
+                 <MapPin className="ml-2 h-4 w-4" />
                </Link>
              </Button>
          </div>
