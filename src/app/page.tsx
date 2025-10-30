@@ -153,8 +153,8 @@ export default function Home() {
          <h2 className="text-2xl font-bold">Contacter</h2>
          <div className="flex flex-wrap justify-center gap-4 mt-2">
              <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60 h-8 px-3 text-xs">
-               <Link href="https://www.syndicat-aal.fr/content/11-le-conseil-d-administration" target="_blank" rel="noopener noreferrer">
-                 bureau AAL
+               <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#conseil-administration" target="_blank" rel="noopener noreferrer">
+                 Bureau AAL
                  <Users className="ml-2 h-4 w-4" />
                </Link>
              </Button>
