@@ -69,7 +69,7 @@ export default function NewsletterPage() {
                 </Button>
             </div>
             
-            <div className="pt-6 text-right">
+            <div className="pt-6 text-center">
                 <p>Merci de votre mobilisation et de votre engagement.</p>
                 <p className="font-semibold">Bien confraternellement,</p>
                 <div className="mt-4 space-y-1">
