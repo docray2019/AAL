@@ -150,7 +150,7 @@ export default function Home() {
       </div>
 
        <footer className="relative z-20 w-full p-8 text-center text-white space-y-4">
-         <h2 className="text-2xl font-bold">Contacter</h2>
+         <h2 className="text-2xl font-bold">Contact</h2>
          <div className="flex flex-wrap justify-center gap-4 mt-2">
              <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60 h-8 px-3 text-xs">
                <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=Loïc%20Kerdiles" target="_blank" rel="noopener noreferrer">
