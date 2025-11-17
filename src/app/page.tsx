@@ -106,8 +106,8 @@ export default function Home() {
                </Link>
              </Button>
             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-8 px-3 text-xs">
-              <Link href="https://www.syndicat-aal.fr/actualite" target="_blank" rel="noopener noreferrer">
-                Actualités
+              <Link href="/newsletter">
+                Dernière Newsletter
                 <Newspaper className="ml-2 h-4 w-4" />
               </Link>
             </Button>
@@ -159,7 +159,7 @@ export default function Home() {
                </Link>
              </Button>
              <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60 h-8 px-3 text-xs">
-               <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=ELUS%20AAL%20dEN%20dREGION" target="_blank" rel="noopener noreferrer">
+               <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=ELUS%20AAL%20EN%20REGION" target="_blank" rel="noopener noreferrer">
                  Élus Régionaux
                  <MapPin className="ml-2 h-4 w-4" />
                </Link>
