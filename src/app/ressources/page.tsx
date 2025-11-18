@@ -22,9 +22,9 @@ export default function RessourcesPage() {
               </Link>
             </Button>
             <Button asChild className="w-full justify-center py-4 text-base bg-blue-500 hover:bg-blue-600">
-              <Link href="https://www.senat.fr/enseance/textes/20251119.html" target="_blank" rel="noopener noreferrer">
+              <Link href="/plfss-2026-senat">
                 <Landmark className="mr-2 h-5 w-5" />
-                1ère lecture en séance publique
+                PLFSS 2026 - Sénat
               </Link>
             </Button>
             <Button asChild className="w-full justify-center py-4 text-base bg-blue-500 hover:bg-blue-600">
