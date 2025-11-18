@@ -1,6 +1,6 @@
 'use client';
 import { Button } from '@/components/ui/button';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { ArrowLeft, FileText } from 'lucide-react';
 import Link from 'next/link';
 
@@ -14,13 +14,16 @@ export default function PlfssSenatPage() {
               PLFSS 2026 - Sénat
             </CardTitle>
           </CardHeader>
-          <CardContent className="space-y-4">
+          <CardContent className="space-y-4 text-center">
             <Button asChild className="w-full justify-center py-4 text-base bg-blue-500 hover:bg-blue-600">
               <Link href="/plfss-2026-senat/resume">
                 <FileText className="mr-2 h-5 w-5" />
-                Résumé en 20 points (CAS)
+                Résumé en 20 points (CAS*)
               </Link>
             </Button>
+            <p className="text-sm text-muted-foreground pt-2">
+              *CAS: Commission des Affaires Sociales
+            </p>
             {/* Add other buttons related to PLFSS 2026 Sénat here */}
           </CardContent>
         </Card>
