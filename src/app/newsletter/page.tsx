@@ -29,7 +29,7 @@ export default function NewsletterPage() {
             <CardTitle className="text-2xl font-bold text-blue-600">
               MOBILISATION GÉNÉRALE : TOUS À BRUXELLES !
             </CardTitle>
-            <p className="text-lg font-semibold">Notre mobilisation grandit : il faut continuer à s'inscrire !</p>
+            <p className="text-lg font-semibold">Notre mobilisation s'accentue et grandit: il faut continuer à s'inscrire !</p>
           </CardHeader>
           <CardContent className="space-y-6 text-gray-800">
             <p className="font-semibold">Chère consœur, cher confrère,</p>

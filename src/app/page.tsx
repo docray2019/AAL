@@ -1,7 +1,7 @@
 'use client';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { ArrowRight, User, Newspaper, MessageSquare, Shield, Star, Download, FileText, Landmark, LogOut, Users, MapPin } from 'lucide-react';
+import { ArrowRight, User, Newspaper, MessageSquare, Shield, Star, Download, FileText, Landmark, LogOut, Users, MapPin, Library } from 'lucide-react';
 import Image from 'next/image';
 import { useUser, useAuth } from '@/firebase';
 import { useRouter } from 'next/navigation';
@@ -117,6 +117,12 @@ export default function Home() {
                 <FileText className="ml-2 h-4 w-4" />
               </Link>
             </Button>
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-8 px-3 text-xs">
+              <Link href="/ressources">
+                Ressources
+                <Library className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
             <div className="flex flex-col items-center gap-4">
                <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-8 px-3 text-xs">
                 <Link href="https://chat.whatsapp.com/DJrKO6K461H2OzPF4QK8Gh?mode=wwt" target="_blank" rel="noopener noreferrer">
@@ -159,7 +165,7 @@ export default function Home() {
                </Link>
              </Button>
              <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60 h-8 px-3 text-xs">
-               <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=ELUS%20AAL%20EN%20REGION" target="_blank" rel="noopener noreferrer">
+               <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=ELUS%20AAL%20dEN%20dREGION" target="_blank" rel="noopener noreferrer">
                  Élus Régionaux
                  <MapPin className="ml-2 h-4 w-4" />
                </Link>
