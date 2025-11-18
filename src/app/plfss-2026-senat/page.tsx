@@ -21,12 +21,6 @@ export default function PlfssSenatPage() {
                 Résumé en 20 points (CAS*)
               </Link>
             </Button>
-             <Button asChild className="w-full justify-center py-4 text-base bg-blue-500 hover:bg-blue-600">
-              <Link href="https://www.senat.fr/enseance/textes/20251119.html" target="_blank" rel="noopener noreferrer">
-                <Landmark className="mr-2 h-5 w-5" />
-                1ère lecture en séance publique
-              </Link>
-            </Button>
             <p className="text-sm text-muted-foreground pt-2">
               *CAS: Commission des Affaires Sociales
             </p>
