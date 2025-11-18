@@ -19,7 +19,7 @@ export default function InstallerPage() {
         <Card className="max-w-3xl mx-auto">
           <CardHeader>
             <CardTitle className="text-2xl font-bold text-center">
-              Installer l'application sur votre écran d'accueil
+              Installation de l'application sur votre écran d'accueil
             </CardTitle>
             <CardDescription className="text-center text-gray-600">
               Suivez ces étapes simples pour un accès rapide.
