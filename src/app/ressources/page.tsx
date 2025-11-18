@@ -22,7 +22,7 @@ export default function RessourcesPage() {
               </Link>
             </Button>
             <Button asChild className="w-full justify-center py-4 text-base bg-blue-500 hover:bg-blue-600">
-              <Link href="#">
+              <Link href="/plfss-2026-senat">
                 <FileText className="mr-2 h-5 w-5" />
                 PLFSS 2026 Sénat
               </Link>
