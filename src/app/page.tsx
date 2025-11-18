@@ -111,12 +111,6 @@ export default function Home() {
                 <Newspaper className="ml-2 h-4 w-4" />
               </Link>
             </Button>
-            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-8 px-3 text-xs animate-blink">
-              <Link href="/rapport-hcaam">
-                Résumé: Rapport HCAAM
-                <FileText className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-8 px-3 text-xs">
               <Link href="/ressources">
                 Ressources
@@ -159,7 +153,7 @@ export default function Home() {
          <h2 className="text-2xl font-bold">Contact</h2>
          <div className="flex flex-wrap justify-center gap-4 mt-2">
              <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60 h-8 px-3 text-xs">
-               <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=Loïc%20Kerdiles" target="_blank" rel="noopener noreferrer">
+               <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=Lo%C3%AFc%20Kerdiles" target="_blank" rel="noopener noreferrer">
                  Bureau AAL
                  <Users className="ml-2 h-4 w-4" />
                </Link>
