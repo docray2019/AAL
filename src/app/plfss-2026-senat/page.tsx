@@ -19,10 +19,10 @@ export default function PlfssSenatPage() {
             </Link>
           </CardHeader>
           <CardContent className="space-y-4 text-center">
-            <Button asChild className="w-full justify-center py-4 text-base bg-blue-500 hover:bg-blue-600">
+            <Button asChild className="w-full justify-center py-6 text-base bg-blue-500 hover:bg-blue-600">
               <Link href="/plfss-2026-senat/resume">
                 <FileText className="mr-2 h-5 w-5" />
-                Résumé en 20 points des conclusions de la CAS*
+                Résumé en 20 points<br></br> des conclusions de la CAS*
               </Link>
             </Button>
             <p className="text-sm text-muted-foreground pt-2">
