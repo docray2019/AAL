@@ -1,7 +1,7 @@
 'use client';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
-import { ArrowLeft, FileText, Landmark } from 'lucide-react';
+import { ArrowLeft, FileText } from 'lucide-react';
 import Link from 'next/link';
 
 export default function PlfssSenatPage() {
@@ -10,9 +10,13 @@ export default function PlfssSenatPage() {
       <div className="w-full max-w-md">
         <Card className="shadow-none border-none bg-transparent">
           <CardHeader>
-            <CardTitle className="text-3xl font-bold text-center text-blue-600">
-              PLFSS 2026 - Sénat
-            </CardTitle>
+            <Link href="https://www.senat.fr/enseance/textes/20251119.html" target="_blank" rel="noopener noreferrer">
+                <CardTitle className="text-3xl font-bold text-center text-blue-600 hover:underline">
+                PLFSS 2026 - Sénat
+                <br />
+                <span className="text-2xl">1ère lecture séance publique 19-25/11</span>
+                </CardTitle>
+            </Link>
           </CardHeader>
           <CardContent className="space-y-4 text-center">
             <Button asChild className="w-full justify-center py-4 text-base bg-blue-500 hover:bg-blue-600">
