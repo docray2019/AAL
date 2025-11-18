@@ -16,7 +16,7 @@ export default function RessourcesPage() {
           </CardHeader>
           <CardContent className="space-y-4">
             <Button asChild variant="destructive" className="w-full justify-center py-4 text-base">
-              <Link href="#">
+              <Link href="/pieges-plfss-2026">
                 <AlertTriangle className="mr-2 h-5 w-5" />
                 Pièges du PLFSS 2026
               </Link>
