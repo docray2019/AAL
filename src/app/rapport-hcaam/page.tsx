@@ -68,7 +68,7 @@ export default function RapportHcaamPage() {
       <div className="container mx-auto px-4 py-8">
         <div className="mb-6">
           <Button asChild variant="outline">
-            <Link href="/">
+            <Link href="/ressources">
               <ArrowLeft className="mr-2 h-4 w-4" />
               Retour
             </Link>
@@ -76,17 +76,17 @@ export default function RapportHcaamPage() {
         </div>
         <Card>
           <CardHeader>
-            <CardTitle className="text-2xl font-bold text-center">
+            <CardTitle className="text-2xl font-bold text-center text-primary">
               Résumé: Les 20 points les plus importants du rapport HCAAM sur les dépassements d'honoraires
             </CardTitle>
           </CardHeader>
           <CardContent className="space-y-6">
             {points.map((section, index) => (
-              <div key={index} className="space-y-2">
-                <h3 className="text-lg font-semibold">{section.category}</h3>
-                <ul className="list-disc list-inside space-y-1 text-gray-700">
+              <div key={index} className="space-y-2 p-4 rounded-lg border bg-card shadow-sm">
+                <h3 className="text-lg font-semibold text-secondary-foreground">{section.category}</h3>
+                <ul className="list-disc list-inside space-y-2 text-muted-foreground">
                   {section.items.map((item, itemIndex) => (
-                    <li key={itemIndex}>{item}</li>
+                    <li key={itemIndex} className="pl-2">{item}</li>
                   ))}
                 </ul>
               </div>
