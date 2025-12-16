@@ -97,21 +97,10 @@ export default function NewsletterPage() {
                 <p>Nous vous tiendrons informés dès <strong className="font-bold">mardi 16 décembre au soir</strong> et tiendrons une <strong className="font-bold">conférence de presse le jeudi 18 décembre</strong>.</p>
             </div>
 
-            <Alert variant="destructive">
-              <AlertTitle>🔴 RAPPEL IMPORTANT</AlertTitle>
-              <AlertDescription>
-                <p className="font-bold">Seules les inscriptions réglées sont comptabilisées et valident votre participation.</p>
-                <div className="my-2 p-3 bg-gray-100 dark:bg-gray-800 rounded-md text-center">
-                    <p>LOGIN : <strong className="font-mono">LEBLOC</strong></p>
-                    <p>MDP : <strong className="font-mono">BRUX@2026</strong></p>
-                </div>
-              </AlertDescription>
-            </Alert>
-
             <div className="text-center pt-4">
                 <Button asChild className="bg-yellow-400 text-black hover:bg-yellow-300 text-lg px-8 py-6">
                     <Link href="/operation-bruxelles">
-                        Je m'engage dès maintenant en cliquant ici
+                        Je m'engage dès maintenant <br /> en cliquant ici
                         <Landmark className="ml-2 h-5 w-5" />
                     </Link>
                 </Button>
