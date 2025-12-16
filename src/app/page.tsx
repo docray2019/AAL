@@ -1,7 +1,7 @@
 'use client';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { ArrowRight, User, Newspaper, MessageSquare, Shield, Star, Download, FileText, Landmark, LogOut, Users, MapPin, Library, Sparkles } from 'lucide-react';
+import { ArrowRight, User, Newspaper, MessageSquare, Shield, Star, Download, FileText, Landmark, LogOut, Users, MapPin, Library, Sparkles, Scale } from 'lucide-react';
 import Image from 'next/image';
 import { useUser, useAuth } from '@/firebase';
 import { useRouter } from 'next/navigation';
@@ -121,6 +121,12 @@ export default function Home() {
               <Link href="/ressources">
                 Ressources
                 <Library className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
+             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-12 px-6 text-base">
+              <Link href="/notes-juridiques">
+                Notes juridiques et stratégiques
+                <Scale className="ml-2 h-4 w-4" />
               </Link>
             </Button>
             <div className="flex flex-col items-center gap-4">
