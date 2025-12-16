@@ -1,7 +1,7 @@
 'use client';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
 
@@ -35,6 +35,14 @@ export default function WeeklyNewsPage() {
                   height={450}
                   className="rounded-lg shadow-md mx-auto"
                 />
+              </div>
+              <div className="text-center">
+                <Button asChild>
+                  <Link href="/analyse-plfss-2026">
+                    Voir l'analyse du PLFSS 2026
+                    <ArrowRight className="ml-2 h-4 w-4" />
+                  </Link>
+                </Button>
               </div>
             </div>
 
