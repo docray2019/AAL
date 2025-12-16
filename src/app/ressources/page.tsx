@@ -21,6 +21,12 @@ export default function RessourcesPage() {
                 Rapport HCAAM
               </Link>
             </Button>
+            <Button asChild className="w-full justify-center py-4 text-base bg-blue-500 hover:bg-blue-600">
+              <Link href="/rapport-hcaam">
+                <FileText className="mr-2 h-5 w-5" />
+                Rapport sur les DH
+              </Link>
+            </Button>
             <Button asChild className="w-full justify-center py-4 text-base bg-green-500 hover:bg-green-600">
               <Link href="/analyse-plfss-2026">
                 <FileText className="mr-2 h-5 w-5" />
