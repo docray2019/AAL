@@ -46,7 +46,7 @@ export default function WeeklyNewsPage() {
                   <li>La seule démarche indispensable est de se déclarer en arrêt auprès de la direction de son établissement.</li>
                   <li>Légalement, c'est ensuite la direction de l'établissement qui doit signaler à l'ARS son incapacité à assurer la PDSES.</li>
                   <li>Cette déclaration de l'établissement déclenche la possibilité d'une réquisition par le préfet.</li>
-                  <li>Il n'est pas nécessaire d'écrire personnellement à l'ARS ou au CDOM.</li>
+                  <li><span className="bg-yellow-300 px-1 rounded">Il n'est pas nécessaire d'écrire personnellement à l'ARS ou au CDOM.</span></li>
                 </ul>
               </div>
             </div>
