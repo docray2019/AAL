@@ -1,7 +1,7 @@
 'use client';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, Scale, Shield } from 'lucide-react';
 import Link from 'next/link';
 
 export default function NotesJuridiquesPage() {
@@ -22,10 +22,19 @@ export default function NotesJuridiquesPage() {
               Notes juridiques et stratégiques
             </CardTitle>
           </CardHeader>
-          <CardContent>
-            <p className="text-center text-gray-500">
-              Le contenu de cette page sera bientôt disponible.
-            </p>
+          <CardContent className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-6">
+            <Button asChild className="w-full sm:w-auto" size="lg">
+              <Link href="/notes-strategiques">
+                <Shield className="mr-2 h-5 w-5" />
+                Note stratégique
+              </Link>
+            </Button>
+            <Button asChild className="w-full sm:w-auto" size="lg">
+              <Link href="/notes-juridiques-detail">
+                <Scale className="mr-2 h-5 w-5" />
+                Note juridique
+              </Link>
+            </Button>
           </CardContent>
         </Card>
       </div>
