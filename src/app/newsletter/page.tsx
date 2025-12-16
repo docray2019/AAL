@@ -184,14 +184,6 @@ export default function NewsletterPage() {
               <p className="text-center font-bold">Le moment est décisif.</p>
             </div>
 
-            <Alert variant="destructive">
-              <AlertTitle>⚠️ Important</AlertTitle>
-              <AlertDescription>
-                <p><strong className="font-bold">Ne transférez pas cette newsletter</strong>, cela peut perturber la réception de nos envois futurs ! Le transfert peut entraîner votre désinscription ou empêcher la réception de nos prochains envois.</p>
-                <p>Pour partager nos newsletters : invitez vos contacts à s'inscrire directement sur notre site web (conformément au RGPD).</p>
-              </AlertDescription>
-            </Alert>
-
             <div className="pt-6 text-center">
                 <p className="font-semibold">Contact</p>
                 <p>Membre fondateur du syndicat représentatif LE BLOC</p>
