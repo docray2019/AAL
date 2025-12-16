@@ -3,6 +3,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function WeeklyNewsPage() {
   return (
@@ -26,6 +27,15 @@ export default function WeeklyNewsPage() {
           <CardContent className="space-y-8">
             <div className="space-y-4">
               <h3 className="text-xl font-semibold text-primary">Résultats du vote solennel du PLFSS 2026</h3>
+              <div className="my-4">
+                <Image
+                  src="/image/plfss_vote.png"
+                  alt="Résultats du vote du PLFSS 2026"
+                  width={700}
+                  height={450}
+                  className="rounded-lg shadow-md mx-auto"
+                />
+              </div>
               <div className="text-center">
                 <Button asChild>
                   <Link href="/pieges-plfss-2026">
