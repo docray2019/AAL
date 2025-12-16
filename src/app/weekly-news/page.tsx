@@ -36,14 +36,6 @@ export default function WeeklyNewsPage() {
                   className="rounded-lg shadow-md mx-auto"
                 />
               </div>
-              <div className="text-center">
-                <Button asChild>
-                  <Link href="/pieges-plfss-2026">
-                    Voir l'analyse du PLFSS 2026
-                    <ArrowLeft className="ml-2 h-4 w-4 transform rotate-180" />
-                  </Link>
-                </Button>
-              </div>
             </div>
 
             <div className="space-y-4 pt-4">
