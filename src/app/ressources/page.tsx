@@ -21,6 +21,18 @@ export default function RessourcesPage() {
                 Rapport HCAAM
               </Link>
             </Button>
+            <Button asChild className="w-full justify-center py-4 text-base bg-destructive hover:bg-destructive/90">
+              <Link href="/pieges-plfss-2026">
+                <AlertTriangle className="mr-2 h-5 w-5" />
+                Analyse PLFSS voté le 16/12/2025
+              </Link>
+            </Button>
+            <Button asChild className="w-full justify-center py-4 text-base bg-blue-500 hover:bg-blue-600">
+              <Link href="/plfss-2026-senat">
+                <Landmark className="mr-2 h-5 w-5" />
+                PLFSS 2026 - Sénat
+              </Link>
+            </Button>
           </CardContent>
         </Card>
       </div>
