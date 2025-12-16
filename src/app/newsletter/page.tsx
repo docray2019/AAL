@@ -98,7 +98,7 @@ export default function NewsletterPage() {
             </div>
 
             <div className="text-center pt-4">
-                <Button asChild className="bg-yellow-400 text-black hover:bg-yellow-300 text-lg px-8 py-6">
+                <Button asChild className="bg-yellow-400 text-black hover:bg-yellow-300 text-lg px-8 py-8">
                     <Link href="/operation-bruxelles">
                         Je m'engage dès maintenant <br /> en cliquant ici
                         <Landmark className="ml-2 h-5 w-5" />
