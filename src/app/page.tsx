@@ -1,7 +1,7 @@
 'use client';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { ArrowRight, User, Newspaper, MessageSquare, Shield, Star, Download, FileText, Landmark, LogOut, Users, MapPin, Library } from 'lucide-react';
+import { ArrowRight, User, Newspaper, MessageSquare, Shield, Star, Download, FileText, Landmark, LogOut, Users, MapPin, Library, Sparkles } from 'lucide-react';
 import Image from 'next/image';
 import { useUser, useAuth } from '@/firebase';
 import { useRouter } from 'next/navigation';
@@ -99,26 +99,32 @@ export default function Home() {
       <div className="relative z-20 flex flex-grow flex-col items-center justify-center text-center text-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col items-center gap-4">
-            <Button asChild variant="outline" className="bg-yellow-400 text-black hover:bg-yellow-300 mb-4">
+            <Button asChild variant="outline" className="bg-yellow-400 text-black hover:bg-yellow-300 mb-4 h-12 px-6 text-base">
                <Link href="/operation-bruxelles">
                  Opération Bruxelles
                  <Landmark className="ml-2 h-4 w-4" />
                </Link>
              </Button>
-            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-10 px-4 text-sm">
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-12 px-6 text-base">
+              <Link href="/weekly-news">
+                News de la semaine
+                <Sparkles className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-12 px-6 text-base">
               <Link href="/newsletter">
                 Dernière Newsletter
                 <Newspaper className="ml-2 h-4 w-4" />
               </Link>
             </Button>
-            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-10 px-4 text-sm">
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-12 px-6 text-base">
               <Link href="/ressources">
                 Ressources
                 <Library className="ml-2 h-4 w-4" />
               </Link>
             </Button>
             <div className="flex flex-col items-center gap-4">
-               <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-10 px-4 text-sm">
+               <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-12 px-6 text-base">
                 <Link href="https://chat.whatsapp.com/DJrKO6K461H2OzPF4QK8Gh?mode=wwt" target="_blank" rel="noopener noreferrer">
                   Groupe WhatsApp
                   <MessageSquare className="ml-2 h-3 w-3" />
