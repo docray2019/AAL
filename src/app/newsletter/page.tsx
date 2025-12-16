@@ -177,7 +177,7 @@ export default function NewsletterPage() {
               <div className="text-center pt-4">
                   <Button asChild>
                       <Link href="https://www.syndicat-aal.fr/3-adhesion-aal" target="_blank" rel="noopener noreferrer">
-                          Rejoignez-nous ou renouvelez votre adhésion pour 2025
+                          Rejoignez-nous ou renouvelez <br /> votre adhésion pour 2025
                       </Link>
                   </Button>
               </div>
@@ -191,17 +191,20 @@ export default function NewsletterPage() {
                 <p>Pour partager nos newsletters : invitez vos contacts à s'inscrire directement sur notre site web (conformément au RGPD).</p>
               </AlertDescription>
             </Alert>
-            
-            <div className="border-t pt-6 text-center space-y-4">
-                <h3 className="text-lg font-semibold">Contact</h3>
-                <p className="font-semibold">Membre fondateur du syndicat représentatif LE BLOC<br/>Union AAL-SYNGOF-UCDF</p>
-                <div className="flex justify-center items-center gap-4">
-                    <Phone className="h-4 w-4"/>
-                    <p>+33 (0)7 77 72 93 07</p>
-                </div>
-                <div className="flex justify-center items-center gap-4">
-                    <MapPin className="h-4 w-4"/>
-                    <p>6 RUE PÉTRARQUE, 31000 TOULOUSE - France</p>
+
+            <div className="pt-6 text-center">
+                <p className="font-semibold">Contact</p>
+                <p>Membre fondateur du syndicat représentatif LE BLOC</p>
+                <p>Union AAL-SYNGOF-UCDF</p>
+                <div className="flex justify-center items-center gap-4 mt-2">
+                    <Link href="tel:+33777729307" className="flex items-center gap-1 text-blue-600 hover:underline">
+                        <Phone size={16} />
+                        +33 (0)7 77 72 93 07
+                    </Link>
+                    <Link href="https://www.google.com/maps/search/?api=1&query=6+RUE+PÉTRARQUE,+31000+TOULOUSE" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 text-blue-600 hover:underline">
+                        <MapPin size={16} />
+                        6 RUE PÉTRARQUE, 31000 TOULOUSE
+                    </Link>
                 </div>
             </div>
 
