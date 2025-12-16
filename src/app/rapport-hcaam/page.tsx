@@ -190,9 +190,9 @@ export default function RapportHcaamPage() {
             ))}
           </CardContent>
           <CardFooter className="flex flex-col items-center justify-center pt-6 gap-4">
-             <Button asChild variant="link">
+             <Button asChild variant="link" className="text-center">
               <Link href="https://www.assemblee-nationale.fr/dyn/16/rapports/cs-droit-ass-mal/l16b2511_rapport-fond" target="_blank" rel="noopener noreferrer">
-                Consulter les rapports sur le site de l'Assemblée nationale
+                Consulter les rapports <br /> sur le site de l'Assemblée nationale
               </Link>
             </Button>
             <Button asChild>
