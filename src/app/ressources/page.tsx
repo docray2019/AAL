@@ -27,6 +27,12 @@ export default function RessourcesPage() {
                 PLFSS 2026 - Sénat
               </Link>
             </Button>
+            <Button asChild className="w-full justify-center py-4 text-base bg-green-500 hover:bg-green-600">
+              <Link href="/analyse-plfss-2026">
+                <FileText className="mr-2 h-5 w-5" />
+                Analyse PLFSS voté le 16/12/2025
+              </Link>
+            </Button>
           </CardContent>
         </Card>
       </div>
