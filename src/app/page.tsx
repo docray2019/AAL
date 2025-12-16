@@ -99,38 +99,38 @@ export default function Home() {
       <div className="relative z-20 flex flex-grow flex-col items-center justify-center text-center text-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col items-center gap-4">
-            <Button asChild variant="outline" className="bg-yellow-400 text-black hover:bg-yellow-300 mb-4 h-auto min-h-12 px-6 text-base whitespace-normal text-center leading-tight">
+            <Button asChild variant="outline" className="bg-yellow-400 text-black hover:bg-yellow-300 mb-4 h-auto min-h-12 px-6 text-sm whitespace-normal text-center leading-tight w-60">
                <Link href="/operation-bruxelles">
                  Opération Bruxelles
                  <Landmark className="ml-2 h-4 w-4" />
                </Link>
              </Button>
-            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-auto min-h-12 px-6 text-base whitespace-normal text-center leading-tight">
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-auto min-h-12 px-6 text-sm whitespace-normal text-center leading-tight w-60">
               <Link href="/weekly-news">
                 News de la semaine
                 <Sparkles className="ml-2 h-4 w-4" />
               </Link>
             </Button>
-            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-auto min-h-12 px-6 text-base whitespace-normal text-center leading-tight">
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-auto min-h-12 px-6 text-sm whitespace-normal text-center leading-tight w-60">
               <Link href="/newsletter">
                 Dernière Newsletter
                 <Newspaper className="ml-2 h-4 w-4" />
               </Link>
             </Button>
-            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-auto min-h-12 px-6 text-base whitespace-normal text-center leading-tight">
+            <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-auto min-h-12 px-6 text-sm whitespace-normal text-center leading-tight w-60">
               <Link href="/ressources">
                 Ressources
                 <Library className="ml-2 h-4 w-4" />
               </Link>
             </Button>
-             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-auto min-h-12 px-6 text-base whitespace-normal text-center leading-tight">
+             <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-auto min-h-12 px-6 text-sm whitespace-normal text-center leading-tight w-60">
               <Link href="/notes-juridiques">
                 Notes juridiques<br />et stratégiques
                 <Scale className="ml-2 h-4 w-4" />
               </Link>
             </Button>
             <div className="flex flex-col items-center gap-4">
-               <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-auto min-h-12 px-6 text-base whitespace-normal text-center leading-tight">
+               <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/80 h-auto min-h-12 px-6 text-sm whitespace-normal text-center leading-tight w-60">
                 <Link href="https://chat.whatsapp.com/DJrKO6K461H2OzPF4QK8Gh?mode=wwt" target="_blank" rel="noopener noreferrer">
                   Groupe WhatsApp
                   <MessageSquare className="ml-2 h-3 w-3" />
@@ -181,3 +181,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
