@@ -28,6 +28,9 @@ export default function RootLayout({
         <FirebaseClientProvider>
           <div className="flex flex-col min-h-screen">
             <main className="flex-grow">{children}</main>
+            <footer className="bg-gray-800 text-white text-center p-2 text-sm">
+              Dev by Soignantrepreneurs SAS 2025
+            </footer>
           </div>
           <Toaster />
         </FirebaseClientProvider>
