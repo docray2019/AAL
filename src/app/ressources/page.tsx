@@ -1,7 +1,7 @@
 'use client';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { ArrowLeft, FileText, Landmark } from 'lucide-react';
+import { ArrowLeft, FileText } from 'lucide-react';
 import Link from 'next/link';
 
 export default function RessourcesPage() {
@@ -19,12 +19,6 @@ export default function RessourcesPage() {
               <Link href="/rapport-hcaam">
                 <FileText className="mr-2 h-5 w-5" />
                 Rapport HCAAM
-              </Link>
-            </Button>
-            <Button asChild className="w-full justify-center py-4 text-base bg-blue-500 hover:bg-blue-600">
-              <Link href="/plfss-2026-senat">
-                <Landmark className="mr-2 h-5 w-5" />
-                PLFSS 2026 - Sénat
               </Link>
             </Button>
             <Button asChild className="w-full justify-center py-4 text-base bg-green-500 hover:bg-green-600">
