@@ -3,6 +3,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 const Section = ({ title, children }: { title: string, children: React.ReactNode }) => (
     <div className="space-y-2">
@@ -27,6 +28,13 @@ export default function NotesStrategiquesPage() {
         </div>
         <Card>
           <CardHeader className="text-center">
+            <Image
+                src="/image/IAlogoAAL.png"
+                alt="Logo AAL"
+                width={64}
+                height={64}
+                className="mx-auto mb-4"
+            />
             <CardTitle className="text-2xl font-bold">
               NOTE STRATÉGIQUE AAL
             </CardTitle>
