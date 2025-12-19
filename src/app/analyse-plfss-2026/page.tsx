@@ -2,7 +2,7 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
-import { ArrowLeft, AlertTriangle } from 'lucide-react';
+import { ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
 
 const Section = ({ title, children }: { title: string, children: React.ReactNode }) => (
@@ -33,55 +33,53 @@ export default function AnalysePlfss2026Page() {
             <CardTitle className="text-2xl font-bold text-center">PLFSS 2026 — Analyse des menaces pour l’exercice libéral (Syndicat AAL)</CardTitle>
             <CardDescription className="text-center">MAJ : 19/12/2025</CardDescription>
           </CardHeader>
-          <CardContent className="space-y-6">
-            <p className="text-gray-700">
-              Ce document synthétise les principales dispositions du PLFSS 2026, adoptées à l’Assemblée nationale, ayant un impact direct ou indirect sur l’exercice des professionnels de santé libéraux.
-            </p>
+          <CardContent className="space-y-6 text-gray-800">
+            <p>Ce document synthétise les principales dispositions du PLFSS 2026, adoptées à l’Assemblée nationale, ayant un impact direct ou indirect sur l’exercice des professionnels de santé libéraux.</p>
 
             <div className="p-4 bg-red-50 border-l-4 border-red-500 text-red-800">
                 <p><strong className="font-bold">Le PLFSS 2026 marque un durcissement net de la régulation de l’exercice libéral.</strong></p>
             </div>
             
-            <Section title="Encadrement des dépassements d'honoraires">
-                <ul className="list-disc list-inside space-y-2">
-                    <li>Certaines nouvelles prises en charge (notamment les parcours d’accompagnement préventif) excluent toute possibilité de dépassement.</li>
-                    <li>Les établissements privés de SMR et de psychiatrie voient leurs tarifs nationaux minorés lorsque des honoraires libéraux sont facturés en leur sein — le MCO étant à ce stade exclu, mais un précédent préoccupant est créé.</li>
-                </ul>
-            </Section>
+            <div className="space-y-4">
+              <p>Il encadre plus strictement les dépassements d’honoraires :</p>
+              <ul className="list-disc list-inside space-y-1 pl-4">
+                <li>certaines nouvelles prises en charge (notamment les parcours d’accompagnement préventif) excluent toute possibilité de dépassement ;</li>
+                <li>les établissements privés de SMR et de psychiatrie voient leurs tarifs nationaux minorés lorsque des honoraires libéraux sont facturés en leur sein — le MCO étant à ce stade exclu, mais un précédent préoccupant est créé.</li>
+              </ul>
+            </div>
 
-            <Section title="Pouvoirs renforcés de l'Assurance Maladie">
-                <p>L’Assurance Maladie obtient des pouvoirs renforcés de fixation unilatérale des tarifs, notamment via :</p>
-                <ul className="list-disc list-inside space-y-2">
-                    <li>la révision de la nomenclature,</li>
-                    <li>la possibilité d’arrêter les tarifs par voie réglementaire en l’absence d’accord conventionnel.</li>
-                </ul>
-                <p>Cela affaiblit le cadre du dialogue conventionnel et expose les libéraux à des baisses tarifaires imposées.</p>
-            </Section>
+            <div className="space-y-4">
+              <p>L’Assurance Maladie obtient des pouvoirs renforcés de fixation unilatérale des tarifs, notamment via :</p>
+               <ul className="list-disc list-inside space-y-1 pl-4">
+                <li>la révision de la nomenclature,</li>
+                <li>la possibilité d’arrêter les tarifs par voie réglementaire en l’absence d’accord conventionnel.</li>
+              </ul>
+              <p>Cela affaiblit le cadre du dialogue conventionnel et expose les libéraux à des baisses tarifaires imposées.</p>
+            </div>
 
-            <Section title="Verrouillage du système conventionnel">
-                <p>Le texte pénalise l’exercice hors convention, en le rendant inopérant pour le patient (plus de remboursement). Le système est ainsi verrouillé dans la convention.</p>
-            </Section>
+            <p>Le texte pénalise l’exercice hors convention, en le rendant inopérant pour le patient (plus de remboursement). Le système est ainsi verrouillé dans la convention.</p>
 
-            <Section title="Renforcement de la maîtrise médicalisée">
-                <ul className="list-disc list-inside space-y-2">
-                    <li>Plafonnement des durées d’arrêts de travail.</li>
-                    <li>Obligation de justification médicale au-delà de seuils définis.</li>
-                    <li>Montée en puissance du contrôle par les services médicaux.</li>
-                </ul>
+            <div className="space-y-4">
+               <p>Le texte renforce les dispositifs de maîtrise médicalisée :</p>
+               <ul className="list-disc list-inside space-y-1 pl-4">
+                  <li>plafonnement des durées d’arrêts de travail,</li>
+                  <li>obligation de justification médicale au-delà de seuils définis,</li>
+                  <li>montée en puissance du contrôle par les services médicaux.</li>
+               </ul>
                 <p>Parallèlement, l’usage du Dossier Médical Partagé (DMP) devient contraignant, avec sanctions financières en cas de non-respect des obligations de consultation ou d’alimentation.</p>
-            </Section>
-
-            <Section title="Contraintes contractuelles indirectes">
+            </div>
+           
+            <div className="space-y-4">
                  <p>Des mesures indirectes contractuelles ajoutent des contraintes :</p>
-                <ul className="list-disc list-inside space-y-2">
-                    <li>Certains dispositifs incitatifs conditionnent l’exercice à l’usage exclusif des tarifs opposables.</li>
-                    <li>La participation obligatoire à la permanence des soins.</li>
-                    <li>Le tiers payant intégral.</li>
-                    <li>L’absence de dépassements pour intégrer certaines structures ou expérimentations.</li>
+                <ul className="list-disc list-inside space-y-1 pl-4">
+                    <li>certains dispositifs incitatifs conditionnent l’exercice à l’usage exclusif des tarifs opposables,</li>
+                    <li>la participation obligatoire à la permanence des soins,</li>
+                    <li>le tiers payant intégral,</li>
+                    <li>l’absence de dépassements pour intégrer certaines structures ou expérimentations.</li>
                 </ul>
-            </Section>
+            </div>
             
-            <p className="font-semibold text-gray-800 pt-4">
+            <p className="font-semibold pt-4">
               Pris dans leur ensemble, ces dispositifs traduisent une réduction progressive de l’autonomie tarifaire, organisationnelle et clinique des professionnels de santé libéraux, au profit d’un pilotage accru par l’Assurance Maladie, faisant peser un risque systémique sur le modèle de l’exercice libéral.
             </p>
 
