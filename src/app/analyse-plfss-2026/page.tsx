@@ -2,27 +2,31 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, AlertTriangle } from 'lucide-react';
 import Link from 'next/link';
-
-const Section = ({ title, children }: { title: string, children: React.ReactNode }) => (
-    <div className="space-y-3">
-        <h3 className="text-xl font-semibold text-primary">{title}</h3>
-        <div className="text-gray-700 space-y-2 pl-4 border-l-2 border-primary/30">
-            {children}
-        </div>
-    </div>
-);
 
 export default function AnalysePlfss2026Page() {
   const measures = [
     { article: "Art. 73", title: "Minoration des tarifs des établissements lorsque des honoraires libéraux sont facturés", scope: "SMR (ex-SSR) et psychiatrie — MCO exclu", impact: "Pression économique indirecte sur les praticiens libéraux exerçant en établissement ; précédent juridique dangereux." },
-    { article: "Art. 54", title: "Parcours d’accompagnement préventif", scope: "Soins de ville (actes intégrés au parcours)", impact: "Atteinte directe à la liberté tarifaire." },
+    { article: "Art. 54", title: "Parcours d’accompagnement préventif (interdiction des dépassements)", scope: "Soins de ville (actes intégrés au parcours)", impact: "Atteinte directe à la liberté tarifaire." },
     { article: "Art. 77–78", title: "Révision de la nomenclature et fixation tarifaire unilatérale", scope: "Tous professionnels conventionnés", impact: "Affaiblissement du dialogue conventionnel ; risque de baisse tarifaire imposée." },
-    { article: "Art. 61", title: "Encadrement des arrêts de travail", scope: "Prescripteurs libéraux", impact: "Contrôle accru de la pratique ; pression médico-administrative." },
+    { article: "Art. 61", title: "Encadrement des arrêts de travail (plafonnement, justification)", scope: "Prescripteurs libéraux", impact: "Contrôle accru de la pratique ; pression médico-administrative." },
     { article: "Art. 85", title: "Obligations DMP + sanctions financières", scope: "Tous professionnels de santé", impact: "Charge administrative supplémentaire + risque de pénalités financières." },
-    { article: "Art. 60", title: "Contrats et structures incitatives", scope: "Jeunes installés, structures non programmées", impact: "Restriction de l’autonomie économique et organisationnelle." },
+    { article: "Art. 60", title: "Contrats et structures incitatives (obligations tarifaires et organisationnelles)", scope: "Jeunes installés, structures non programmées", impact: "Restriction de l’autonomie économique et organisationnelle." },
     { article: "Art. 76 — 26 bis", title: "Fin du remboursement des prescriptions des médecins non conventionnés (secteur 3)", scope: "Entrée en vigueur : 1er janvier 2027. Exceptions : prescriptions gratuites pour soi / proches", impact: "Pression majeure vers le conventionnement ; restriction d’accès aux soins hors convention ; risque de rupture de parcours pour certains patients." },
+  ];
+
+  const summaryPoints = [
+      "1. Interdiction des dépassements pour les nouveaux parcours de prévention.",
+      "2. Baisse des tarifs des cliniques (SMR/Psy) si des honoraires libéraux y sont facturés.",
+      "3. Pouvoir de l'Assurance Maladie de fixer unilatéralement les tarifs sans accord conventionnel.",
+      "4. Fin du remboursement des actes et prescriptions pour les patients consultant en secteur 3.",
+      "5. Plafonnement et contrôle renforcé des arrêts de travail.",
+      "6. Sanctions financières pour non-respect des obligations liées au DMP.",
+      "7. Contrats incitatifs imposant tarifs opposables et tiers payant intégral.",
+      "8. Menace sur la liberté d'installation via des contraintes géographiques et tarifaires.",
+      "9. Affaiblissement général du paritarisme et du dialogue conventionnel.",
+      "10. Risque systémique sur l'autonomie clinique, tarifaire et organisationnelle de l'exercice libéral."
   ];
 
   return (
@@ -40,6 +44,23 @@ export default function AnalysePlfss2026Page() {
                 <p><strong className="font-bold">Le PLFSS 2026 marque un durcissement net de la régulation de l’exercice libéral.</strong></p>
             </div>
             
+            <Card className="bg-amber-50 border-amber-300 shadow-none">
+              <CardHeader className="flex-row items-center gap-4 space-y-0 pb-4">
+                  <AlertTriangle className="w-8 h-8 text-amber-600" />
+                  <CardTitle className="text-xl text-amber-800">Les 10 menaces clés en résumé</CardTitle>
+              </CardHeader>
+              <CardContent>
+                  <ul className="space-y-2 text-sm text-amber-900">
+                      {summaryPoints.map((point, index) => (
+                          <li key={index} className="flex items-start">
+                              <span className="mr-2 font-medium">{point.split('.')[0]}.</span>
+                              <span className="flex-1">{point.substring(point.indexOf('.') + 1).trim()}</span>
+                          </li>
+                      ))}
+                  </ul>
+              </CardContent>
+            </Card>
+
             <div className="space-y-4">
               <p>Il encadre plus strictement les dépassements d’honoraires :</p>
               <ul className="list-disc list-inside space-y-1 pl-4">
