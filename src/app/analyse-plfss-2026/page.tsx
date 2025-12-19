@@ -23,8 +23,8 @@ export default function AnalysePlfss2026Page() {
       "4. Fin du remboursement des actes et prescriptions pour les patients consultant en secteur 3.",
       "5. Plafonnement et contrôle renforcé des arrêts de travail.",
       "6. Sanctions financières pour non-respect des obligations liées au DMP.",
-      "7. Contrats incitatifs imposant tarifs opposables et tiers payant intégral.",
-      "8. Menace sur la liberté d'installation via des contraintes géographiques et tarifaires.",
+      "7. Contrats incitatifs conditionnant l'exercice aux tarifs opposables et au tiers payant intégral.",
+      "8. Restriction de l’autonomie pour les jeunes installés via des contrats incitatifs.",
       "9. Affaiblissement général du paritarisme et du dialogue conventionnel.",
       "10. Risque systémique sur l'autonomie clinique, tarifaire et organisationnelle de l'exercice libéral."
   ];
