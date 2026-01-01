@@ -1,7 +1,7 @@
 'use client';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { ArrowRight, User, Newspaper, MessageSquare, Shield, Star, Download, FileText, Landmark, LogOut, Users, MapPin, Library, Sparkles, Scale } from 'lucide-react';
+import { ArrowRight, User, Newspaper, MessageSquare, Shield, Star, Download, FileText, Landmark, LogOut, Users, MapPin, Library, Sparkles, Scale, AlertTriangle } from 'lucide-react';
 import Image from 'next/image';
 import { useUser, useAuth } from '@/firebase';
 import { useRouter } from 'next/navigation';
@@ -105,6 +105,12 @@ export default function Home() {
                  <Landmark className="ml-2 h-4 w-4" />
                </Link>
              </Button>
+            <Button asChild variant="destructive" className="bg-red-600/80 hover:bg-red-500/80 text-white animate-blink mb-4 h-auto min-h-12 px-6 text-sm whitespace-normal text-center leading-tight w-60">
+              <Link href="/requisitions">
+                Nous contacter
+                <AlertTriangle className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
             <Button asChild variant="outline" className="bg-black/10 border-white text-white hover:bg-white/80 h-auto min-h-12 px-6 text-xs whitespace-normal text-center leading-tight w-60">
               <Link href="/weekly-news">
                 News de la semaine
@@ -162,7 +168,7 @@ export default function Home() {
       </div>
 
        <footer className="relative z-20 w-full p-8 text-center text-white space-y-4">
-         <h2 className="text-2xl font-bold">Contact</h2>
+         <h2 className="text-2xl font-bold">Nous contacter</h2>
          <div className="flex flex-wrap justify-center gap-4 mt-2">
              <Button asChild variant="outline" className="bg-black/20 border-white text-white hover:bg-white/60 h-8 px-3 text-xs">
                <Link href="https://www.syndicat-aal.fr/content/4-a-propos-de-l-aal#:~:text=Lo%C3%AFc%20Kerdiles" target="_blank" rel="noopener noreferrer">
