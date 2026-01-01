@@ -107,7 +107,7 @@ export default function Home() {
              </Button>
             <Button asChild variant="destructive" className="bg-red-600/80 hover:bg-red-500/80 text-white animate-blink mb-4 h-auto min-h-12 px-6 text-sm whitespace-normal text-center leading-tight w-60">
               <Link href="/requisitions">
-                Nous contacter
+                REQUISITIONS
                 <AlertTriangle className="ml-2 h-4 w-4" />
               </Link>
             </Button>
